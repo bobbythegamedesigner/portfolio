@@ -169,6 +169,7 @@ button.btn{border:0;background:transparent;cursor:pointer;padding:0;font:inherit
 .games thead th{font-family:var(--hud);font-size:9.5px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);background:var(--panel)}
 .games tbody th{font-family:var(--display);font-weight:400;font-size:15px;text-transform:uppercase;letter-spacing:.02em;color:var(--bone)}
 .games td{color:#9A97A0}
+.games td a{color:var(--flash)}
 .games td:nth-child(3){font-family:var(--hud);font-size:11px;letter-spacing:.06em;color:var(--flash);white-space:nowrap}
 .games tbody tr:last-child th,.games tbody tr:last-child td{border-bottom:0}
 .games tbody tr:hover th,.games tbody tr:hover td{background:#1B1A20}
@@ -308,6 +309,21 @@ button.btn{border:0;background:transparent;cursor:pointer;padding:0;font:inherit
 .strip::-webkit-scrollbar-track{background:var(--panel)}
 .strip::-webkit-scrollbar-thumb{background:#2C2A33}
 .strip::-webkit-scrollbar-thumb:hover{background:var(--purple)}
+.strip.wide li{flex:0 0 min(86vw,560px)}
+.chg.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.changes .lede{max-width:760px}
+/* trailer: poster first, YouTube only on click */
+.vid{display:block;position:relative;margin-top:28px;aspect-ratio:16/9;background:#000;border:1px solid var(--line);overflow:hidden;text-decoration:none}
+.vid img{width:100%;height:100%;object-fit:cover;opacity:.8;transition:opacity .2s}
+.vid:hover img{opacity:1}
+.vid .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:14px 26px}
+.vid .play:before{background:var(--purple)}
+.vid .play>span{white-space:nowrap;font-family:Archivo,sans-serif;font-weight:900;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#fff;display:block}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* process steps */
+.process{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:30px}
+.process li{background:var(--panel-2);padding:14px 16px;font-size:14px;color:var(--bone);line-height:1.4}
+.process span{display:block;font-family:var(--display);font-size:22px;color:var(--purple-lit);margin-bottom:4px}
 .ws-foot{padding:48px 0 0}
 .ws-foot h2{font-family:var(--display);font-weight:400;font-size:clamp(28px,3.6vw,42px);text-transform:uppercase;line-height:1}
 .ws-foot p{margin-top:12px;color:var(--body);max-width:640px}
@@ -322,7 +338,8 @@ button.btn{border:0;background:transparent;cursor:pointer;padding:0;font:inherit
 @media (max-width:860px){
   .beat{grid-template-columns:1fr;gap:24px}
   .beat figure{max-width:420px}
-  .chg{grid-template-columns:1fr}
+  .chg,.chg.two{grid-template-columns:1fr}
+  .process{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:620px){
   .top{padding:12px 16px;gap:10px}

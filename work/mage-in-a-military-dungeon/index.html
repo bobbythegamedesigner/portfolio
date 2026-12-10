@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mage in a Military Dungeon — Bobby White</title>
+<meta name="description" content="A solo dungeon crawler demo designed and directed by Lead Game Designer Bobby White, built in Unity with Claude. From genre choice and GDD to prototype, 16-bit art pass and release.">
+<link rel="canonical" href="https://bobbythegamedesigner.github.io/portfolio/work/mage-in-a-military-dungeon/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mage in a Military Dungeon — a solo game demo, designed by me, built with Claude">
+<meta property="og:description" content="A reverse-isekai dungeon crawler: a fantasy mage respawns in a locked-down military facility. How I took it from GDD to a playable release.">
+<meta property="og:url" content="https://bobbythegamedesigner.github.io/portfolio/work/mage-in-a-military-dungeon/">
+<meta property="og:image" content="https://bobbythegamedesigner.github.io/portfolio/work/mage-in-a-military-dungeon/img/mage_carousel_01.jpg">
+<meta property="og:image:width" content="1456">
+<meta property="og:image:height" content="819">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="../../assets/img/bw-emblem.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/main.css">
+</head>
+<body>
+<div class="fx" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="brand" href="../../" aria-label="Bobby White, home">
+    <span class="badge skew" aria-hidden="true"><span>BW</span></span>
+    <span>
+      <span class="who" style="display:block">Bobby White</span>
+      <span class="role" style="display:block">Lead Game Designer</span>
+    </span>
+  </a>
+  <span class="sp"></span>
+  <a class="tbtn" href="../../#contact">Get in touch</a>
+</header>
+
+<main class="ws">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../../#work">← Selected Work</a></nav>
+
+  <header class="ws-head">
+    <div class="kick">Shipped · Unity · Browser · 2026</div>
+    <h1>Mage in a Military Dungeon</h1>
+    <p class="sub">A solo game demo, designed by me, built with Claude.</p>
+    <span class="type skew"><span>Shipped</span></span>
+
+    <a class="vid" href="https://youtu.be/XjApx2QXV_Y" data-yt="XjApx2QXV_Y" target="_blank" rel="noopener" aria-label="Play the trailer on YouTube">
+      <img src="https://i.ytimg.com/vi/XjApx2QXV_Y/hqdefault.jpg" alt="" width="480" height="360">
+      <span class="play skew" aria-hidden="true"><span>▶ Play trailer</span></span>
+    </a>
+
+    <dl class="glance">
+      <div><dt>Role</dt><dd>Solo designer and director</dd></div>
+      <div><dt>Genre</dt><dd>First-person grid dungeon crawler, turn-based and dice-driven</dd></div>
+      <div><dt>Built with</dt><dd>Unity 6, with Claude working in the editor through MCP</dd></div>
+      <div><dt>Platform</dt><dd>Browser, free on <a href="https://bwgamedesigner.itch.io/mage-in-a-military-dungeon" target="_blank" rel="noopener">itch.io ↗</a></dd></div>
+      <div><dt>Credit</dt><dd>Concept, GDD and design by me. Code, art and audio built with AI-assisted tools.</dd></div>
+    </dl>
+
+    <p class="lede">I set myself two goals: build a playable demo with AI doing the production, and make a portfolio piece that proves I can own a game's features and systems from first idea to release. This is how it went, step by step.</p>
+
+    <ol class="process" aria-label="The process, in order">
+      <li><span>01</span>Choose the genre and mechanics</li>
+      <li><span>02</span>Research comparable games</li>
+      <li><span>03</span>Write the GDD</li>
+      <li><span>04</span>Turn the GDD into a project plan for AI</li>
+      <li><span>05</span>Prototype the mechanics</li>
+      <li><span>06</span>Refine gameplay and progression</li>
+      <li><span>07</span>Upscale the art and UI/UX</li>
+      <li><span>08</span>QA and polish</li>
+    </ol>
+  </header>
+
+  <!-- 01 PREMISE -->
+  <section class="beat" aria-labelledby="h-premise">
+    <div>
+      <div class="kick">01 · The premise</div>
+      <h2 id="h-premise">A reverse isekai.</h2>
+      <p>Isekai stories send someone from our world into a fantasy one. I flipped it. <strong>A mage from a fantasy world is respawned in ours,</strong> waking up on the concrete floor of a locked-down military facility.</p>
+      <p>That twist gives the game its whole shape. The mage doesn't belong, so every encounter is a choice between cunning and magic. The goal is to gather intel, find the security room and trigger the self-destruct, then get out before the implosion catches you too.</p>
+    </div>
+    <figure>
+      <img src="img/mage_demo_combat_01.jpg" alt="The finished demo: goal tracker, event log, a combat panel against a security drone with escape, intimidation and distraction rolls, and the security room console." loading="lazy" width="1204" height="1316">
+      <figcaption>The release build</figcaption>
+    </figure>
+  </section>
+
+  <!-- 02 RESEARCH + GDD -->
+  <section class="beat" aria-labelledby="h-gdd">
+    <div>
+      <div class="kick">02 · Research and design</div>
+      <h2 id="h-gdd">Start from the genre, then write it down.</h2>
+      <p>I chose the classic first-person dungeon crawler, the grid-based "blobber", and researched comparable games before writing anything. Then I wrote a 40-page game design document.</p>
+      <p><strong>The GDD became the project plan.</strong> I broke it into seven build phases that an AI could work through one at a time, so every session started with a clear target.</p>
+    </div>
+    <figure>
+      <img src="img/mage_prototype_map_01.jpg" alt="An early prototype map: a handful of grid cells, the player marker and coloured objective squares." loading="lazy" width="868" height="698">
+      <figcaption>Early prototype map</figcaption>
+    </figure>
+  </section>
+
+  <!-- 03 WORKFLOW -->
+  <section class="beat" aria-labelledby="h-flow">
+    <div>
+      <div class="kick">03 · The workflow</div>
+      <h2 id="h-flow">From guidance to collaboration.</h2>
+      <p>At first, Claude took me through every step by hand: setting up the project, then each element, system and feature. While I was doing that, I was also working through Anthropic's Academy courses, and they showed me what MCP makes possible: <strong>Claude working directly in the Unity editor alongside me,</strong> instead of handing me instructions to follow.</p>
+      <p>That changed my role from operator to director. I spent the first sessions prototyping a working game in the blobber format, then kept the design decisions, priorities and feel with me while Claude did the implementation.</p>
+      <div class="note">
+        <div class="l">A design decision, not a code one</div>
+        <p>Every number lives in data, in CSV files and ScriptableObjects, with nothing hard-coded. I can rebalance encounters, rolls and rewards without touching a line of code.</p>
+      </div>
+    </div>
+    <figure>
+      <img src="img/mage_unity_editor_01.jpg" alt="Unity 6 editor showing the first playable build: a stats panel with HP, MP, alert and a Roll D10 button, and an event log." loading="lazy" width="1400" height="992">
+      <figcaption>Unity editor, first playable build</figcaption>
+    </figure>
+  </section>
+
+  <!-- 04 GAMEPLAY -->
+  <section class="beat" aria-labelledby="h-play">
+    <div>
+      <div class="kick">04 · Gameplay and progression</div>
+      <h2 id="h-play">Roll. Explore. Fight.</h2>
+      <p>With the prototype working, I refined the mechanics and progression until the core gameplay was set:</p>
+      <ul class="bullets">
+        <li><strong>Dice-led movement.</strong> You roll a D10 to move through the facility, so every step carries a little risk.</li>
+        <li><strong>An Alert meter.</strong> It tracks how much attention you've drawn, and triggering the self-destruct sends it to maximum.</li>
+        <li><strong>Turn-based combat with a way out.</strong> Fight with melee, archery or an arcane bolt, or roll to escape, intimidate or distract, each with its own target number.</li>
+        <li><strong>A pacing gate.</strong> You need five pieces of Intel from NPC encounters before the security room opens, each with a short line of discovery text. It stops players rushing the ending and teaches the world as they go.</li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/mage_gameplay_early_01.jpg" alt="Early gameplay capture: stats panel with Intel 2 of 5, an event log of encounters and a tripwire, and the minimap." loading="lazy" width="1400" height="875">
+      <figcaption>Early gameplay capture</figcaption>
+    </figure>
+  </section>
+
+  <!-- 05 ART -->
+  <section class="beat" aria-labelledby="h-art">
+    <div>
+      <div class="kick">05 · Art and interface</div>
+      <h2 id="h-art">Finding the 16-bit look.</h2>
+      <p>The first art pass was a very unpalatable, low-detail pixel look. I pushed it towards a higher-quality 16-bit style across walls, doors, characters and the UI, comparing current assets side by side with 16-bit targets.</p>
+      <p><strong>No stolen art.</strong> I steered the generation towards real-world reference instead of other games' assets, and gathered some of that reference myself.</p>
+    </div>
+    <figure>
+      <img src="img/mage_style_comparison_01.jpg" alt="Style comparison: current low-detail walls, door and NPC beside their 16-bit target versions." loading="lazy" width="724" height="1238">
+      <figcaption>Current style vs 16-bit target</figcaption>
+    </figure>
+  </section>
+
+  <!-- 06 PLAYTEST -->
+  <section class="changes" aria-labelledby="h-qa">
+    <div class="kick">06 · QA, polish and what's next</div>
+    <h2 id="h-qa">Feature-complete isn't finished.</h2>
+    <p class="lede" style="margin-top:16px">I playtested the first Windows build myself and wrote down what a player would hit. It needed an exit button, the UI was too small to read in fullscreen, and there was no clear start or intro. Above all, it needed to be more fun, not just feature-complete.</p>
+    <ol class="chg two">
+      <li>
+        <span class="n" aria-hidden="true">1</span>
+        <dl><dt>Problem</dt><dd>No way out, and no clear start.</dd></dl>
+        <dl><dt>Change</dt><dd>A Quit button, a goal tracker ("Explore and gather Intel, 0/5") and an opening line that sets the scene.</dd></dl>
+        <dl><dt>Result</dt><dd class="res">Players know what to do from the start.</dd></dl>
+      </li>
+      <li>
+        <span class="n" aria-hidden="true">2</span>
+        <dl><dt>Next</dt><dd>Maps aren't hand-authored yet.</dd></dl>
+        <dl><dt>Change</dt><dd>Build an in-editor level design tool so I can author each floor's layout and set-pieces myself.</dd></dl>
+        <dl><dt>Result</dt><dd class="res">Pacing that's designed, not rolled.</dd></dl>
+      </li>
+    </ol>
+  </section>
+
+  <!-- CAROUSEL -->
+  <section class="strip-wrap" aria-labelledby="h-strip">
+    <div class="kick">The carousel</div>
+    <h2 id="h-strip">As posted on LinkedIn</h2>
+    <ul class="strip wide" tabindex="0" aria-label="Carousel slides, scroll sideways">
+      <li><img src="img/mage_carousel_01.jpg" alt="Slide 1: Mage in a Military Dungeon, a solo game demo I built with Claude." loading="lazy" width="1456" height="819"></li>
+      <li><img src="img/mage_carousel_02.jpg" alt="Slide 2: the premise, a mage in a military facility." loading="lazy" width="1456" height="819"></li>
+      <li><img src="img/mage_carousel_03.jpg" alt="Slide 3: research and design, starting with dungeon crawlers." loading="lazy" width="1456" height="819"></li>
+      <li><img src="img/mage_carousel_04.jpg" alt="Slide 4: from GDD to working prototype." loading="lazy" width="1456" height="819"></li>
+      <li><img src="img/mage_carousel_05.jpg" alt="Slide 5: from guidance to collaboration, Claude, MCP and Unity." loading="lazy" width="1456" height="819"></li>
+      <li><img src="img/mage_carousel_06.jpg" alt="Slide 6: roll, explore, fight." loading="lazy" width="1456" height="819"></li>
+      <li><img src="img/mage_carousel_07.jpg" alt="Slide 7: finding the 16-bit look." loading="lazy" width="1456" height="819"></li>
+      <li><img src="img/mage_carousel_08.jpg" alt="Slide 8: a solo prototype, designed and refined with AI." loading="lazy" width="1456" height="819"></li>
+    </ul>
+  </section>
+
+  <section class="ws-foot" aria-labelledby="h-foot">
+    <div class="kick">Play it</div>
+    <h2 id="h-foot">Short, free, in your browser.</h2>
+    <p>The demo is short by design. If you're hiring for someone who can take a game from a blank page to something playable, this is what that looks like.</p>
+    <div class="acts">
+      <a class="btn p" href="https://bwgamedesigner.itch.io/mage-in-a-military-dungeon" target="_blank" rel="noopener"><span class="inner"><span>Play on itch.io</span></span></a>
+      <a class="btn s" href="../steal-an-egg-teardown/"><span class="inner"><span>Next: Steal An Egg teardown</span></span></a>
+      <a class="btn s" href="mailto:bobbythewriter1@gmail.com?subject=Mage%20in%20a%20Military%20Dungeon"><span class="inner"><span>Email me</span></span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© Bobby White 2026</span>
+  <a href="../../">Main menu</a>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>

@@ -26,6 +26,20 @@
     a.addEventListener('click', function () { setView(a.getAttribute('data-view')); });
   });
 
+  /* ---- trailer: swap the poster for a YouTube player on click ---- */
+  document.querySelectorAll('a.vid[data-yt]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + a.getAttribute('data-yt') + '?autoplay=1&rel=0';
+      f.title = 'Trailer';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      var box = document.createElement('div'); box.className = 'vid'; box.appendChild(f);
+      a.replaceWith(box);
+    });
+  });
+
   /* ---- CV request: confirmation after FormSubmit redirects back ---- */
   if (/[?&]cv=sent/.test(location.search)) {
     var sent = document.getElementById('cv-sent'), row = document.querySelector('.cv-row');
