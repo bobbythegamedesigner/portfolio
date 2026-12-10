@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Steal An Egg teardown — Bobby White</title>
+<meta name="description" content="A teardown of the Roblox game Steal An Egg by Lead Game Designer Bobby White: its core loop, two-clock economy and FTUE, and the three changes he'd make.">
+<link rel="canonical" href="https://bobbythegamedesigner.github.io/portfolio/work/steal-an-egg-teardown/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Steal An Egg — what it gets right, and what I'd change">
+<meta property="og:description" content="Loop, economy and FTUE of a hit Roblox steal-and-defend game, broken down by Lead Game Designer Bobby White.">
+<meta property="og:url" content="https://bobbythegamedesigner.github.io/portfolio/work/steal-an-egg-teardown/">
+<meta property="og:image" content="https://bobbythegamedesigner.github.io/portfolio/work/steal-an-egg-teardown/img/stealanegg_carousel_01.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1350">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="../../assets/img/bw-emblem.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/main.css">
+</head>
+<body>
+<div class="fx" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="brand" href="../../" aria-label="Bobby White, home">
+    <span class="badge skew" aria-hidden="true"><span>BW</span></span>
+    <span>
+      <span class="who" style="display:block">Bobby White</span>
+      <span class="role" style="display:block">Lead Game Designer</span>
+    </span>
+  </a>
+  <span class="sp"></span>
+  <a class="tbtn" href="../../#contact">Get in touch</a>
+</header>
+
+<main class="ws">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../../#craft">← The Craft</a></nav>
+
+  <header class="ws-head">
+    <div class="kick">Teardown · Roblox · October 2026</div>
+    <h1>Steal An Egg</h1>
+    <p class="sub">What it gets right, and what I'd change.</p>
+    <span class="type skew"><span>Teardown</span></span>
+
+    <dl class="glance">
+      <div><dt>Type</dt><dd>Self-directed teardown</dd></div>
+      <div><dt>Platform</dt><dd>Roblox</dd></div>
+      <div><dt>Genre</dt><dd>Steal-and-defend, from the wave Steal a Brainrot started</dd></div>
+      <div><dt>Focus</dt><dd>Core loop, economy, FTUE</dd></div>
+      <div><dt>Output</dt><dd>Written breakdown and a six-slide <a href="https://lnkd.in/p/eEF23gky" target="_blank" rel="noopener">LinkedIn carousel ↗</a></dd></div>
+    </dl>
+
+    <p class="lede">Steal An Egg explains almost nothing in words, yet new players know what to do within seconds. I played it to find out how it pulls that off, where its systems quietly stop working, and what I'd change if it were my game.</p>
+  </header>
+
+  <!-- 01 LOOP -->
+  <section class="beat" aria-labelledby="h-loop">
+    <div>
+      <div class="kick">01 · The loop</div>
+      <h2 id="h-loop">One tense chase pays for everything else.</h2>
+      <ol class="steps">
+        <li class="act"><span>1 · Active</span><b>Steal</b><em>Grab an egg and outrun the creature</em></li>
+        <li><span>2 · Passive</span><b>Hatch</b><em>Plant it in your pen</em></li>
+        <li><span>3 · Passive</span><b>Earn</b><em>Pets make coins over time</em></li>
+        <li><span>4 · Passive</span><b>Upgrade</b><em>Bigger farm, faster feet</em></li>
+      </ol>
+      <p>Only one of the four steps asks anything of the player. You sprint into a creature's zone, take an egg and race it back to the safety zone. Everything after that runs by itself: the egg hatches in your pen, the pet earns coins, and coins buy a bigger farm and faster feet.</p>
+      <p><strong>A short burst of skill funds a long tail of idle income,</strong> so the game works whether you're playing hard or leaving it running. Other players can steal your egg too, by setting traps that make you drop it, and everyone carries a bat to fight them off. That keeps the one active step tense.</p>
+    </div>
+    <figure>
+      <img src="img/stealanegg_carousel_02.jpg" alt="Carousel slide: the loop as four purple boxes. Steal is active; hatch, earn and upgrade are passive." loading="lazy" width="1080" height="1350">
+      <figcaption>Slide 2 of the carousel</figcaption>
+    </figure>
+  </section>
+
+  <!-- 02 ECONOMY -->
+  <section class="beat" aria-labelledby="h-econ">
+    <div>
+      <div class="kick">02 · The economy</div>
+      <h2 id="h-econ">Two clocks gate your progress.</h2>
+      <p><strong>Clock one is coins.</strong> Pets in your farm earn passively, and rarer, bigger pets earn more. Coins buy farm slots, and each slot is another earner. It raises <em>how much</em> you earn, so it's priced highest.</p>
+      <p><strong>Clock two is speed.</strong> The treadmill builds your walking speed, and each deeper creature zone needs more of it. Speed unlocks rarer eggs, so it raises <em>what</em> you can earn. Avatar trails multiply the treadmill's gains: the third of three currency sinks, after the farm and the treadmill.</p>
+      <div class="note">
+        <div class="l">The pacer · Night cycle</div>
+        <p>Every three or four minutes, night locks the creature zones, resets every nest and speeds up hatching. It's a forced pause that spaces out the active step and gives the passive steps their moment.</p>
+      </div>
+      <div class="note">
+        <div class="l">The gap · Selling</div>
+        <p>Selling a pet returns very little, and fusing three duplicates has better odds of something rarer, so selling stops mattering after the early game. But the inventory ceiling is high, so the time selling <em>would</em> help is late on, clearing out low-value pets, and the game gives you no quick way to do it.</p>
+      </div>
+    </div>
+    <figure>
+      <img src="img/stealanegg_carousel_03.jpg" alt="Carousel slide: two clocks, coins and speed, with the night cycle as the pacer." loading="lazy" width="1080" height="1350">
+      <figcaption>Slide 3 of the carousel</figcaption>
+    </figure>
+  </section>
+
+  <!-- 03 FTUE -->
+  <section class="beat" aria-labelledby="h-ftue">
+    <div>
+      <div class="kick">03 · The FTUE</div>
+      <h2 id="h-ftue">One instruction at a time.</h2>
+      <ol class="prompts" aria-label="Tutorial objectives, in order">
+        <li class="skew"><span>Steal an Egg!</span></li>
+        <li class="skew"><span>Go to your Pen!</span></li>
+        <li class="skew"><span>Place your Egg!</span></li>
+        <li class="skew"><span>Hatch the Egg!</span></li>
+        <li class="skew"><span>Place your Pet!</span></li>
+      </ol>
+      <p>The tutorial is five short objectives, each with an arrow pointing the way. The details do the teaching:</p>
+      <ul class="bullets">
+        <li><strong>The goal is visible from spawn.</strong> On the way to your first nest you pass other players' stocked pens, so you see what you're building towards before you've earned anything.</li>
+        <li><strong>The danger is sold, not explained.</strong> Taking an egg wakes the creature with an audio sting and an exclamation mark, and a red-eye filter creeps across the HUD as it closes in.</li>
+        <li><strong>Green always means money.</strong> "+$5" particles over each pet, the passive income readout and every purchase confirmation are green, and rarity has its own colour code.</li>
+      </ul>
+      <div class="note">
+        <div class="l">Where it stops</div>
+        <p>The tutorial ends at your first pet. Everything else is left to discovery: what happens when you're caught (which differs by zone), the night cycle, the treadmill and its upgrades, farm upgrades, fusion, Index milestone rewards and the trails shop.</p>
+      </div>
+    </div>
+    <figure>
+      <img src="img/stealanegg_carousel_04.jpg" alt="Carousel slide: the five tutorial prompts in sequence, with a screenshot of the RUN!! warning and notes on the UI." loading="lazy" width="1080" height="1350">
+      <figcaption>Slide 4 of the carousel</figcaption>
+    </figure>
+  </section>
+
+  <!-- 04 WHAT I'D CHANGE -->
+  <section class="changes" aria-labelledby="h-chg">
+    <div class="kick">04 · What I'd change</div>
+    <h2 id="h-chg">Teach it when it matters.</h2>
+    <ol class="chg">
+      <li>
+        <span class="n" aria-hidden="true">1</span>
+        <dl><dt>Problem</dt><dd>Features get missed.</dd></dl>
+        <dl><dt>Change</dt><dd>Progressive disclosure: unlock Fusion when a player owns three duplicates, and the Trails shop at 100 coins, the price of the first trail.</dd></dl>
+        <dl><dt>Result</dt><dd class="res">Every system gets found, at the moment it's useful.</dd></dl>
+      </li>
+      <li>
+        <span class="n" aria-hidden="true">2</span>
+        <dl><dt>Problem</dt><dd>Getting caught feels like a dead end.</dd></dl>
+        <dl><dt>Change</dt><dd>Fold the treadmill into the tutorial: point straight to it after a player's first capture.</dd></dl>
+        <dl><dt>Result</dt><dd class="res">Failure reads as "get faster", not "get good".</dd></dl>
+      </li>
+      <li>
+        <span class="n" aria-hidden="true">3</span>
+        <dl><dt>Problem</dt><dd>Selling stops mattering.</dd></dl>
+        <dl><dt>Change</dt><dd>Add bulk-sell, or a sale value that rises as inventory nears its cap.</dd></dl>
+        <dl><dt>Result</dt><dd class="res">Selling stays useful in the late game.</dd></dl>
+      </li>
+    </ol>
+  </section>
+
+  <!-- CAROUSEL -->
+  <section class="strip-wrap" aria-labelledby="h-strip">
+    <div class="kick">The carousel</div>
+    <h2 id="h-strip">As posted on LinkedIn</h2>
+    <ul class="strip" tabindex="0" aria-label="Carousel slides, scroll sideways">
+      <li><img src="img/stealanegg_carousel_01.jpg" alt="Slide 1: cover. Roblox teardown, Steal An Egg: what it gets right, and what I'd change." loading="lazy" width="1080" height="1350"></li>
+      <li><img src="img/stealanegg_carousel_02.jpg" alt="Slide 2: the loop." loading="lazy" width="1080" height="1350"></li>
+      <li><img src="img/stealanegg_carousel_03.jpg" alt="Slide 3: the economy." loading="lazy" width="1080" height="1350"></li>
+      <li><img src="img/stealanegg_carousel_04.jpg" alt="Slide 4: the FTUE." loading="lazy" width="1080" height="1350"></li>
+      <li><img src="img/stealanegg_carousel_05.jpg" alt="Slide 5: what I'd change, three problems and fixes." loading="lazy" width="1080" height="1350"></li>
+      <li><img src="img/stealanegg_carousel_06.jpg" alt="Slide 6: what's the best FTUE you've played on Roblox?" loading="lazy" width="1080" height="1350"></li>
+    </ul>
+    <p style="margin-top:6px"><a class="tbtn" href="https://lnkd.in/p/eEF23gky" target="_blank" rel="noopener">View the post on LinkedIn ↗</a></p>
+  </section>
+
+  <section class="ws-foot" aria-labelledby="h-foot">
+    <div class="kick">Next</div>
+    <h2 id="h-foot">Want this thinking on your game?</h2>
+    <p>I'm available for lead and senior design roles, and for contract work on loops, economies and onboarding.</p>
+    <div class="acts">
+      <a class="btn p" href="mailto:bobbythewriter1@gmail.com?subject=Your%20Steal%20An%20Egg%20teardown"><span class="inner"><span>Email me</span></span></a>
+      <a class="btn s" href="../../#craft"><span class="inner"><span>More from The Craft</span></span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© Bobby White 2026</span>
+  <a href="../../">Main menu</a>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>

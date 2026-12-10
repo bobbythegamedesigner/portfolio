@@ -1,2014 +1,277 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB" class="no-js">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bobby White — Game Designer</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bobby White — Lead Game Designer</title>
+<meta name="description" content="Bobby White, Lead Game Designer. Branded Roblox, UEFN and mobile games for Mattel, Nickelodeon, Premier League, Hugo Boss, Eurovision and TWICE. 175M+ Roblox visits.">
+<link rel="canonical" href="https://bobbythegamedesigner.github.io/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bobby White — Lead Game Designer">
+<meta property="og:description" content="I build worlds brands trust. Narrative-led design across Roblox, UEFN, mobile and beyond.">
+<meta property="og:url" content="https://bobbythegamedesigner.github.io/portfolio/">
+<meta property="og:image" content="https://bobbythegamedesigner.github.io/portfolio/assets/img/og-home.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="assets/img/bw-emblem.svg" type="image/svg+xml">
+<script>
+/* Decide the mode before paint: menu UI on wide screens, plain scroll otherwise or on request. */
+(function(){var d=document.documentElement,s=location.search,p=null;d.classList.remove('no-js');
+try{p=localStorage.getItem('bw-view')}catch(e){}
+if(/[?&]view=plain/.test(s)){p='plain';try{localStorage.setItem('bw-view','plain')}catch(e){}}
+if(/[?&]view=menu/.test(s)){p='menu';try{localStorage.setItem('bw-view','menu')}catch(e){}}
+if(p!=='plain'&&window.matchMedia&&matchMedia('(min-width:900px) and (min-height:560px)').matches)d.classList.add('mm');})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
-
-<style>
-  :root {
-    --ink: #0e0d0b;
-    --ink-muted: #5a5852;
-    --ink-faint: #a09c94;
-    --surface: #f5f3ee;
-    --surface-alt: #eceae3;
-    --accent: #c8440e;
-    --accent-light: #f2e8e2;
-    --accent-dark: #8f2d07;
-    --white: #ffffff;
-    --radius: 4px;
-    --radius-lg: 12px;
-  }
-
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-  html { scroll-behavior: smooth; }
-
-  body {
-    font-family: 'DM Sans', sans-serif;
-    background: var(--surface);
-    color: var(--ink);
-    font-size: 16px;
-    line-height: 1.65;
-    overflow-x: hidden;
-  }
-
-  /* ─── TYPOGRAPHY ─── */
-  h1, h2, h3, h4 {
-    font-family: 'Syne', sans-serif;
-    line-height: 1.1;
-    letter-spacing: -0.02em;
-  }
-
-  /* ─── NAV ─── */
-  nav {
-    position: fixed;
-    top: 0; left: 0; right: 0;
-    z-index: 100;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 1.25rem 2rem;
-    background: rgba(245, 243, 238, 0.92);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border-bottom: 1px solid rgba(14,13,11,0.08);
-  }
-
-  .nav-logo {
-    font-family: 'Syne', sans-serif;
-    font-weight: 800;
-    font-size: 1.1rem;
-    color: var(--ink);
-    text-decoration: none;
-    letter-spacing: -0.03em;
-  }
-
-  .nav-logo span { color: var(--accent); }
-
-  .nav-links {
-    display: flex;
-    gap: 2rem;
-    list-style: none;
-  }
-
-  .nav-links a {
-    text-decoration: none;
-    color: var(--ink-muted);
-    font-size: 0.875rem;
-    font-weight: 500;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    transition: color 0.2s;
-  }
-
-  .nav-links a:hover { color: var(--accent); }
-
-  .nav-cta {
-    background: var(--ink) !important;
-    color: var(--surface) !important;
-    padding: 0.5rem 1.25rem;
-    border-radius: 100px;
-    transition: background 0.2s !important;
-  }
-
-  .nav-cta:hover { background: var(--accent) !important; color: var(--white) !important; }
-
-  /* Mobile nav toggle */
-  .nav-burger {
-    display: none;
-    flex-direction: column;
-    gap: 5px;
-    cursor: pointer;
-    background: none;
-    border: none;
-    padding: 4px;
-  }
-
-  .nav-burger span {
-    display: block;
-    width: 24px;
-    height: 2px;
-    background: var(--ink);
-    border-radius: 2px;
-    transition: all 0.3s;
-  }
-
-  /* ─── HERO ─── */
-  #hero {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    padding: 7rem 2rem 4rem;
-    position: relative;
-    overflow: hidden;
-  }
-
-  .hero-inner {
-    max-width: 1200px;
-    margin: 0 auto;
-    width: 100%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 4rem;
-    align-items: start;
-  }
-
-  .hero-right {
-    position: relative;
-  }
-
-  .hero-eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-size: 0.75rem;
-    font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 1.5rem;
-  }
-
-  .hero-eyebrow::before {
-    content: '';
-    display: block;
-    width: 24px;
-    height: 1px;
-    background: var(--accent);
-  }
-
-  .hero-name {
-    font-size: clamp(3.5rem, 8vw, 6rem);
-    font-weight: 800;
-    line-height: 0.95;
-    letter-spacing: -0.04em;
-    margin-bottom: 0.5rem;
-    color: var(--ink);
-  }
-
-  .hero-title {
-    font-family: 'DM Sans', sans-serif;
-    font-size: clamp(1rem, 2vw, 1.25rem);
-    font-weight: 300;
-    font-style: italic;
-    color: var(--ink-muted);
-    margin-bottom: 2rem;
-  }
-
-  .hero-bio {
-    font-size: 1.0625rem;
-    color: var(--ink-muted);
-    line-height: 1.75;
-    margin-bottom: 2.5rem;
-    max-width: 480px;
-  }
-
-  .hero-ctas {
-    display: flex;
-    gap: 1rem;
-    flex-wrap: wrap;
-  }
-
-  .btn-primary {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    background: var(--accent);
-    color: var(--white);
-    padding: 0.875rem 2rem;
-    border-radius: 100px;
-    text-decoration: none;
-    font-weight: 500;
-    font-size: 0.9375rem;
-    transition: background 0.2s, transform 0.15s;
-  }
-
-  .btn-primary:hover { background: var(--accent-dark); transform: translateY(-1px); }
-
-  .btn-secondary {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    background: transparent;
-    color: var(--ink);
-    padding: 0.875rem 2rem;
-    border-radius: 100px;
-    text-decoration: none;
-    font-weight: 500;
-    font-size: 0.9375rem;
-    border: 1.5px solid var(--ink);
-    transition: background 0.2s, color 0.2s, transform 0.15s;
-  }
-
-  .btn-secondary:hover {
-    background: var(--ink);
-    color: var(--surface);
-    transform: translateY(-1px);
-  }
-
-  /* Hero right side — decorative stats */
-  .hero-stats {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.5rem;
-  }
-
-  .stat-card {
-    background: rgba(255,255,255,0.65);
-    backdrop-filter: blur(4px);
-    -webkit-backdrop-filter: blur(4px);
-    border-radius: var(--radius-lg);
-    padding: 1.5rem;
-    border: 1px solid rgba(14,13,11,0.08);
-    position: relative;
-    z-index: 1;
-  }
-
-  .stat-card.accent {
-    background: var(--accent);
-    color: var(--white);
-    grid-column: span 2;
-  }
-
-  .stat-num {
-    font-family: 'Syne', sans-serif;
-    font-size: 2.5rem;
-    font-weight: 800;
-    letter-spacing: -0.03em;
-    line-height: 1;
-    margin-bottom: 0.25rem;
-    color: inherit;
-  }
-
-  .stat-label {
-    font-size: 0.8125rem;
-    color: var(--ink-muted);
-    line-height: 1.3;
-  }
-
-  .stat-card.accent .stat-label { color: rgba(255,255,255,0.75); }
-
-  .stat-card.accent .stat-num { color: var(--white); }
-
-  
-  /* ─── SKILLS TICKER ─── */
-  .ticker-wrap {
-    background: var(--ink);
-    color: var(--surface);
-    padding: 0.875rem 0;
-    overflow: hidden;
-    
-  }
-
-  .ticker-inner {
-    display: inline-flex;
-    animation: ticker 28s linear infinite;
-    gap: 0;
-  }
-
-  .ticker-item {
-    display: inline-flex;
-    align-items: center;
-    gap: 1.5rem;
-    padding: 0 2rem;
-    font-family: 'Syne', sans-serif;
-    font-size: 0.875rem;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-  }
-
-  .ticker-dot {
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: var(--accent);
-    flex-shrink: 0;
-  }
-
-  @keyframes ticker {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
-  }
-
-  /* ─── SECTIONS ─── */
-  section { padding: 6rem 2rem; }
-
-  .section-inner {
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-
-  .section-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-size: 0.75rem;
-    font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 1rem;
-  }
-
-  .section-label::before {
-    content: '';
-    display: block;
-    width: 20px;
-    height: 1px;
-    background: var(--accent);
-  }
-
-  .section-title {
-    font-size: clamp(2rem, 4vw, 3rem);
-    font-weight: 800;
-    letter-spacing: -0.03em;
-    margin-bottom: 3rem;
-    line-height: 1.05;
-  }
-
-  /* ─── EXPERIENCE ─── */
-  #experience { background: var(--white); }
-
-  .exp-grid {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-    border-left: 2px solid var(--surface-alt);
-    margin-left: 1rem;
-  }
-
-  .exp-item {
-    padding: 0 0 3rem 2.5rem;
-    position: relative;
-    cursor: default;
-  }
-
-  .exp-item::before {
-    content: '';
-    position: absolute;
-    left: -7px;
-    top: 6px;
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background: var(--surface-alt);
-    border: 2px solid var(--white);
-    transition: background 0.2s;
-  }
-
-  .exp-item:hover::before { background: var(--accent); }
-
-  .exp-item:last-child { padding-bottom: 0; }
-
-  .exp-meta {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    flex-wrap: wrap;
-    margin-bottom: 0.5rem;
-  }
-
-  .exp-company {
-    font-family: 'Syne', sans-serif;
-    font-size: 1.25rem;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    color: var(--ink);
-  }
-
-  .exp-badge {
-    background: var(--accent-light);
-    color: var(--accent);
-    font-size: 0.75rem;
-    font-weight: 600;
-    padding: 0.2rem 0.75rem;
-    border-radius: 100px;
-    letter-spacing: 0.03em;
-  }
-
-  .exp-role {
-    font-size: 0.9375rem;
-    color: var(--ink-muted);
-    font-weight: 400;
-    margin-bottom: 0.25rem;
-  }
-
-  .exp-dates {
-    font-size: 0.8125rem;
-    color: var(--ink-faint);
-    letter-spacing: 0.02em;
-    margin-bottom: 1rem;
-  }
-
-  .exp-detail {
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height 0.4s ease;
-  }
-
-  .exp-item.open .exp-detail { max-height: 600px; }
-
-  .exp-bullets {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-  }
-
-  .exp-bullets li {
-    display: flex;
-    gap: 0.75rem;
-    font-size: 0.9375rem;
-    color: var(--ink-muted);
-    line-height: 1.6;
-    align-items: flex-start;
-  }
-
-  .exp-bullets li::before {
-    content: '→';
-    color: var(--accent);
-    flex-shrink: 0;
-    margin-top: 0.05rem;
-  }
-
-  .exp-expand {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-size: 0.8125rem;
-    font-weight: 500;
-    color: var(--accent);
-    cursor: pointer;
-    background: none;
-    border: none;
-    padding: 0;
-    margin-bottom: 1rem;
-    letter-spacing: 0.03em;
-    text-transform: uppercase;
-  }
-
-  .exp-expand svg {
-    transition: transform 0.3s;
-  }
-
-  .exp-item.open .exp-expand svg { transform: rotate(180deg); }
-
-  /* ─── SKILLS ─── */
-  #skills { background: var(--surface); }
-
-  .skills-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 1rem;
-  }
-
-  .skill-card {
-    background: var(--white);
-    border: 1px solid rgba(14,13,11,0.07);
-    border-radius: var(--radius-lg);
-    padding: 1.5rem;
-    transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
-    cursor: pointer;
-    user-select: none;
-  }
-
-  .skill-card:hover {
-    border-color: var(--accent);
-    transform: translateY(-2px);
-    box-shadow: 0 4px 16px rgba(200,68,14,0.1);
-  }
-
-  .skill-card.open {
-    border-color: var(--accent);
-    background: var(--accent-light);
-  }
-
-  .skill-card-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.5rem;
-  }
-
-  .skill-card-left {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-  }
-
-  .skill-icon {
-    width: 36px;
-    height: 36px;
-    background: var(--accent-light);
-    border-radius: var(--radius);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    font-size: 1rem;
-    transition: background 0.2s;
-  }
-
-  .skill-card.open .skill-icon {
-    background: var(--accent);
-    color: var(--white);
-  }
-
-  .skill-name {
-    font-family: 'Syne', sans-serif;
-    font-weight: 600;
-    font-size: 0.9375rem;
-    color: var(--ink);
-    letter-spacing: -0.01em;
-    line-height: 1.2;
-  }
-
-  .skill-chevron {
-    flex-shrink: 0;
-    color: var(--ink-faint);
-    transition: transform 0.3s, color 0.2s;
-  }
-
-  .skill-card.open .skill-chevron {
-    transform: rotate(180deg);
-    color: var(--accent);
-  }
-
-  .skill-projects {
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height 0.35s ease, margin-top 0.35s ease;
-    margin-top: 0;
-  }
-
-  .skill-card.open .skill-projects {
-    max-height: 400px;
-    margin-top: 1rem;
-  }
-
-  .skill-projects ul {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 0.375rem;
-    padding-top: 0.75rem;
-    border-top: 1px solid rgba(200,68,14,0.2);
-  }
-
-  .skill-projects li {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-size: 0.8375rem;
-    color: var(--ink-muted);
-    line-height: 1.4;
-  }
-
-  .skill-projects li::before {
-    content: '';
-    display: block;
-    width: 5px;
-    height: 5px;
-    border-radius: 50%;
-    background: var(--accent);
-    flex-shrink: 0;
-  }
-
-  /* ─── PROJECTS ─── */
-  #projects { background: var(--ink); color: var(--surface); }
-
-  #projects .section-label { color: var(--accent); }
-  #projects .section-title { color: var(--white); }
-
-  .projects-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 1.5rem;
-  }
-
-  .project-card {
-    background: rgba(255,255,255,0.05);
-    border: 1px solid rgba(255,255,255,0.1);
-    border-radius: var(--radius-lg);
-    padding: 2rem;
-    transition: background 0.2s, border-color 0.2s, transform 0.2s;
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-  }
-
-  .project-card:hover {
-    background: rgba(200, 68, 14, 0.12);
-    border-color: var(--accent);
-    transform: translateY(-2px);
-  }
-
-  a.project-card {
-    text-decoration: none;
-    cursor: pointer;
-  }
-
-  .project-link-hint {
-    font-size: 0.75rem;
-    color: var(--accent);
-    letter-spacing: 0.04em;
-    margin-top: auto;
-    padding-top: 0.25rem;
-    opacity: 0;
-    transition: opacity 0.2s;
-  }
-
-  a.project-card:hover .project-link-hint { opacity: 1; }
-
-  .project-tag {
-    font-size: 0.6875rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    color: var(--accent);
-  }
-
-  .project-title {
-    font-family: 'Syne', sans-serif;
-    font-size: 1.1875rem;
-    font-weight: 700;
-    color: var(--white);
-    letter-spacing: -0.02em;
-    line-height: 1.2;
-  }
-
-  .project-studio {
-    font-size: 0.8125rem;
-    color: rgba(245,243,238,0.5);
-  }
-
-  .project-desc {
-    font-size: 0.9375rem;
-    color: rgba(245,243,238,0.7);
-    line-height: 1.65;
-    flex: 1;
-  }
-
-  .project-chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-top: auto;
-  }
-
-  .chip {
-    font-size: 0.75rem;
-    padding: 0.2rem 0.625rem;
-    border-radius: 100px;
-    background: rgba(255,255,255,0.08);
-    color: rgba(245,243,238,0.7);
-  }
-
-  /* ─── ABOUT ─── */
-  #about { background: var(--white); }
-
-  .about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 5rem;
-    align-items: start;
-  }
-
-  .about-text p {
-    font-size: 1.0625rem;
-    color: var(--ink-muted);
-    line-height: 1.8;
-    margin-bottom: 1.25rem;
-  }
-
-  .about-text p:last-child { margin-bottom: 0; }
-
-  .about-highlights {
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
-  }
-
-  .highlight-item {
-    display: flex;
-    gap: 1.25rem;
-    align-items: flex-start;
-  }
-
-  .highlight-num {
-    font-family: 'Syne', sans-serif;
-    font-size: 1.75rem;
-    font-weight: 800;
-    color: var(--accent);
-    letter-spacing: -0.03em;
-    line-height: 1;
-    flex-shrink: 0;
-    min-width: 48px;
-  }
-
-  .highlight-text strong {
-    display: block;
-    font-family: 'Syne', sans-serif;
-    font-weight: 700;
-    font-size: 1rem;
-    color: var(--ink);
-    margin-bottom: 0.25rem;
-    letter-spacing: -0.01em;
-  }
-
-  .highlight-text span {
-    font-size: 0.9rem;
-    color: var(--ink-muted);
-    line-height: 1.5;
-  }
-
-  /* ─── CONTACT ─── */
-  #contact {
-    background: var(--surface);
-    text-align: center;
-  }
-
-  .contact-inner { max-width: 640px; margin: 0 auto; }
-
-  .contact-inner .section-label { justify-content: center; }
-  .contact-inner .section-label::before { display: none; }
-
-  .contact-title {
-    font-size: clamp(2.5rem, 5vw, 4rem);
-    font-weight: 800;
-    letter-spacing: -0.04em;
-    line-height: 1.0;
-    margin-bottom: 1.5rem;
-    color: var(--ink);
-  }
-
-  .contact-title em {
-    font-style: normal;
-    color: var(--accent);
-  }
-
-  .contact-sub {
-    font-size: 1.0625rem;
-    color: var(--ink-muted);
-    margin-bottom: 2.5rem;
-    line-height: 1.7;
-  }
-
-  .contact-links {
-    display: flex;
-    justify-content: center;
-    gap: 1rem;
-    flex-wrap: wrap;
-  }
-
-  /* ─── FOOTER ─── */
-  footer {
-    background: var(--ink);
-    color: rgba(245,243,238,0.5);
-    text-align: center;
-    padding: 2rem;
-    font-size: 0.8125rem;
-  }
-
-  footer a { color: var(--accent); text-decoration: none; }
-
-  /* ─── MOBILE ─── */
-  @media (max-width: 768px) {
-    nav { padding: 1rem 1.25rem; }
-
-    .nav-links {
-      display: none;
-      position: fixed;
-      top: 60px;
-      left: 0.75rem;
-      right: 0.75rem;
-      background: var(--white);
-      flex-direction: column;
-      align-items: stretch;
-      gap: 0;
-      z-index: 999;
-      border-radius: 14px;
-      box-shadow: 0 12px 40px rgba(14,13,11,0.2), 0 2px 8px rgba(14,13,11,0.1);
-      border: 1px solid rgba(14,13,11,0.08);
-      overflow: hidden;
-      padding: 0.5rem;
-    }
-
-    .nav-links.open { display: flex; }
-
-    .nav-links li { width: 100%; }
-
-    .nav-links a {
-      display: block;
-      font-size: 0.9375rem;
-      font-weight: 500;
-      padding: 0.875rem 1.25rem;
-      border-radius: 8px;
-      color: var(--ink);
-      width: 100%;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
-
-    .nav-links a:hover {
-      background: var(--surface);
-      color: var(--accent);
-    }
-
-    .nav-links .nav-cta {
-      margin-top: 0.375rem;
-      text-align: center;
-      background: var(--ink) !important;
-      color: var(--surface) !important;
-      border-radius: 100px !important;
-    }
-
-    .nav-links .nav-cta:hover {
-      background: var(--accent) !important;
-    }
-
-    .nav-burger { display: flex; z-index: 1000; }
-
-    .hero-inner {
-      grid-template-columns: 1fr;
-      gap: 2.5rem;
-    }
-
-    .hero-stats {
-      grid-template-columns: 1fr 1fr;
-    }
-
-    .about-grid {
-      grid-template-columns: 1fr;
-      gap: 3rem;
-    }
-
-    section { padding: 4rem 1.25rem; }
-
-    #hero { padding: 6rem 1.25rem 3rem; }
-  }
-
-  @media (max-width: 480px) {
-    .stat-card.accent { grid-column: span 2; }
-    .hero-ctas { flex-direction: column; }
-    .btn-primary, .btn-secondary { text-align: center; justify-content: center; }
-  }
-
-  /* ─── ANIMATIONS ─── */
-  .fade-in {
-    opacity: 1;
-    transform: none;
-  }
-
-  @media (prefers-reduced-motion: no-preference) {
-    .fade-in {
-      opacity: 0;
-      transform: translateY(20px);
-      transition: opacity 0.6s ease, transform 0.6s ease;
-    }
-
-    .fade-in.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
 </head>
 <body>
+<div class="fx" aria-hidden="true"></div>
 
-<div id="navBackdrop" onclick="closeMenu()" style="display:none; position:fixed; inset:0; z-index:90; background:rgba(14,13,11,0.35);"></div>
-<!-- NAV -->
-<nav>
-  <a href="#hero" class="nav-logo">Bobby<span>.</span>White</a>
-  <button class="nav-burger" aria-label="Menu" onclick="toggleMenu()">
-    <span></span><span></span><span></span>
-  </button>
-  <ul class="nav-links" id="navLinks">
-    <li><a href="#specialisms" onclick="closeMenu()">Specialisms</a></li>
-    <li><a href="#experience" onclick="closeMenu()">Experience</a></li>
-    <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
-    <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
-    <li><a href="#about" onclick="closeMenu()">About</a></li>
-    <li><a href="#book" onclick="closeMenu()">Book</a></li>
-    <li><a href="https://bobbythedesigner1.wordpress.com/" target="_blank" rel="noopener" onclick="closeMenu()">Blog ↗</a></li>
-    <li><a href="#contact" class="nav-cta" onclick="closeMenu()">Get in Touch</a></li>
-  </ul>
-</nav>
-
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-inner">
-    <div class="hero-copy">
-      <p class="hero-eyebrow">Game Designer</p>
-      <h1 class="hero-name">Bobby<br>White</h1>
-      <p class="hero-title">Senior Game Designer · Systems · Narrative · UX/UI · Roblox · UEFN · Mobile · PC</p>
-      <p class="hero-bio">
-        I design player-first game experiences across Roblox, UEFN, mobile and PC.
-
-My work blends systems, UX/UI and narrative design to turn complex ideas into clear, engaging features for branded games, live-service experiences and player-driven worlds.
-      </p>
-      <div class="hero-ctas">
-        <a href="#projects" class="btn-primary">View My Work →</a>
-        <a href="#contact" class="btn-secondary">Get In Touch</a>
-      </div>
-    </div>
-
-    <div class="hero-right">
-      <div class="hero-stats fade-in" style="position:relative; background-image:url('bobby.jpg'); background-size:cover; background-position:center top; border-radius:16px; overflow:hidden;">
-        <div style="position:absolute; inset:0; background:rgba(245,243,238,0.82); border-radius:16px;"></div>
-      <div class="stat-card">
-        <div class="stat-num">8+</div>
-        <div class="stat-label">Years of industry experience</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">7</div>
-        <div class="stat-label">Studios collaborated with</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">16+</div>
-        <div class="stat-label">Shipped games & experiences</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">175M+</div>
-        <div class="stat-label">Contributed to Roblox experiences with 175M+ total visits</div>
-      </div>
-      <div class="stat-card accent" style="grid-column: span 2;">
-        <div class="stat-num">Senior Game Designer</div>
-        <div class="stat-label">Lead Game Designer with strong UX/UI, pitch, narrative, and brand activation experience across Roblox, UEFN, Mobile & PC.</div>
-      </div>
-    </div>
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS TICKER -->
-<div class="ticker-wrap" aria-hidden="true">
-  <div class="ticker-inner">
-    <span class="ticker-item"><span class="ticker-dot"></span>Narrative Design</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>UX / UI Design</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Level Design</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Game Writing</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>FTUE & Onboarding</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Monetisation Design</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Live Ops</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Roblox Studio</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Unity</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Quest Design</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Figma</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Community Management</span>
-    <!-- duplicate for seamless loop -->
-    <span class="ticker-item"><span class="ticker-dot"></span>Narrative Design</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>UX / UI Design</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Level Design</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Game Writing</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>FTUE & Onboarding</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Monetisation Design</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Live Ops</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Roblox Studio</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Unity</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Quest Design</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Figma</span>
-    <span class="ticker-item"><span class="ticker-dot"></span>Community Management</span>
-  </div>
+<!-- ============ BOOT (menu mode, first visit only) ============ -->
+<div id="boot" hidden>
+  <div class="emblem skew" aria-hidden="true"><span>BW</span></div>
+  <div class="boot-name">Bobby<br>White</div>
+  <div class="boot-role">Lead Game Designer · Narrative &amp; Systems</div>
+  <button class="press" type="button">Press Start</button>
+  <div class="boot-foot">Click anywhere or press Enter · Sound plays on start · M to mute</div>
 </div>
 
-<!-- SHOWREEL -->
-<section id="showreel" style="background:var(--ink); padding:6rem 2rem;">
-  <div style="max-width:900px; margin:0 auto;">
-    <p style="display:inline-flex; align-items:center; gap:0.5rem; font-size:0.75rem; font-weight:500; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent); margin-bottom:1rem;">
-      <span style="display:block; width:20px; height:1px; background:var(--accent);"></span>
-      Showreel
-    </p>
-    <h2 style="font-family:'Syne',sans-serif; font-size:clamp(2rem,4vw,3rem); font-weight:800; letter-spacing:-0.03em; color:white; margin-bottom:2.5rem; line-height:1.05;">
-      See It in Motion
-    </h2>
-    <div style="position:relative; width:100%; padding-bottom:56.25%; border-radius:12px; overflow:hidden;">
-      <iframe
-        style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;"
-        src="https://www.youtube.com/embed/CZZ6zj8RnfI?autoplay=1&mute=1&loop=1&playlist=CZZ6zj8RnfI&controls=0&modestbranding=1"
-        title="Bobby White Game Design Showreel"
-        frameborder="0"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen>
-      </iframe>
-    </div>
+<div id="shell">
+
+  <header class="top">
+    <a class="brand" href="./" aria-label="Bobby White, home">
+      <span class="badge skew" aria-hidden="true"><span>BW</span></span>
+      <span>
+        <span class="who" style="display:block">Bobby White</span>
+        <span class="role" style="display:block">Lead Game Designer</span>
+      </span>
+    </a>
+    <span class="sp"></span>
+    <span class="chip"><i class="dot" aria-hidden="true"></i> Available<span class="lbl-long">&nbsp;· lead &amp; contract</span></span>
+    <a class="tbtn only-mm" href="?view=plain" data-view="plain">Plain view</a>
+    <a class="tbtn only-plain view-menu" href="?view=menu" data-view="menu">Menu view</a>
+    <button class="tbtn only-mm" id="sfx" type="button" aria-pressed="true">◼ SFX on</button>
+  </header>
+
+  <div class="body">
+
+    <nav class="menu" id="menu" aria-label="Main menu">
+      <div class="menu-label">Main Menu</div>
+      <div class="menu-items">
+        <a class="mi" href="#work" data-p="work"><span class="inner"><span class="num">01</span><span class="txt">Selected Work</span></span></a>
+        <a class="mi" href="#experience" data-p="experience"><span class="inner"><span class="num">02</span><span class="txt">Experience</span></span></a>
+        <a class="mi" href="#craft" data-p="craft"><span class="inner"><span class="num">03</span><span class="txt">The Craft</span></span></a>
+        <a class="mi" href="#leadership" data-p="leadership"><span class="inner"><span class="num">04</span><span class="txt">Leadership</span></span></a>
+        <a class="mi" href="#contact" data-p="contact"><span class="inner"><span class="num">05</span><span class="txt">Contact</span></span></a>
+      </div>
+      <div class="menu-foot" aria-label="At a glance">
+        <div class="stat"><b>8+</b><span>Years</span></div>
+        <div class="stat"><b>15+</b><span>Shipped</span></div>
+        <div class="stat"><b>175M+</b><span>Roblox visits</span></div>
+        <div class="stat"><b>7</b><span>Studios</span></div>
+      </div>
+    </nav>
+
+    <main class="stage" id="stage">
+
+      <!-- 01 SELECTED WORK -->
+      <section class="pane" id="work" aria-labelledby="h-work">
+        <div class="ph">
+          <div class="kick">01 / Selected Work</div>
+          <h1 id="h-work">I build worlds<br>brands <span class="hl skew"><span>trust</span></span></h1>
+          <p>Eight years turning brand briefs into shipped games across Roblox, UEFN, mobile, PC and VR. Narrative first, systems underneath, live ops after launch.</p>
+        </div>
+
+        <div class="cards">
+          <a class="card feat" href="https://bwgamedesigner.itch.io/mage-in-a-military-dungeon" target="_blank" rel="noopener">
+            <div class="tag">Personal · Unity · Browser</div>
+            <h3>Mage in a Military Dungeon</h3>
+            <p>A first-person grid dungeon crawler I designed from a 40-page GDD and directed through seven build phases to a playtested release. Code, art and audio built with AI-assisted tools.</p>
+            <div class="meta"><span>Designer &amp; Director</span><span class="go">Play free ↗</span></div>
+          </a>
+          <a class="card" href="https://www.roblox.com/games/12202678406/TWICE-ARENA" target="_blank" rel="noopener">
+            <div class="tag">Roblox · Karta Games</div>
+            <h3>TWICE Arena</h3>
+            <p>Branded Roblox experiences for global K-pop group TWICE. Concept, design and client management, working directly with the brand.</p>
+            <div class="meta"><span>Lead Game Designer</span><span class="go">Roblox ↗</span></div>
+          </a>
+          <a class="card" href="https://youtu.be/-sriaa4P2YE" target="_blank" rel="noopener">
+            <div class="tag">Roblox · Karta Games · Live events</div>
+            <h3>My Eurovision Party 2026</h3>
+            <p>Ran it end to end, from pitch to live ops: two semi-final live events, the grand final and meet-and-greets inside the official Eurovision Roblox world.</p>
+            <div class="meta"><span>Lead Game Designer</span><span class="go">Trailer ↗</span></div>
+          </a>
+          <a class="card" href="https://www.roblox.com/games/16354460415/PLANET-HUGO-Fashion-Lab" target="_blank" rel="noopener">
+            <div class="tag">Roblox · Karta Games · Fashion</div>
+            <h3>Planet Hugo: Fashion Lab</h3>
+            <p>A branded fashion and lifestyle world for HUGO. Concept, design and client management, matching the Hugo Boss brand vision.</p>
+            <div class="meta"><span>Lead Game Designer</span><span class="go">Roblox ↗</span></div>
+          </a>
+          <div class="card">
+            <div class="tag">Roblox · Karta Games · Sport</div>
+            <h3>Dribble Dash — Premier League</h3>
+            <p>The official Premier League experience on Roblox: fast football gameplay built to carry the league's energy to a global audience.</p>
+            <div class="meta"><span>Lead Game Designer</span><span>Shipped</span></div>
+          </div>
+          <a class="card" href="https://www.roblox.com/games/12396541791/He-Man-Combat-Simulator" target="_blank" rel="noopener">
+            <div class="tag">Roblox · Gamefam · Mattel</div>
+            <h3>He-Man and the Masters of the Universe</h3>
+            <p>Three titles based on the Netflix series: the main world, Battle Simulator and Arena Fighter. I led their design, working directly with Mattel's brand team.</p>
+            <div class="meta"><span>Game Designer</span><span class="go">Roblox ↗</span></div>
+          </a>
+          <a class="card" href="https://www.roblox.com/games/14696958202/SpongeBob-Simulator" target="_blank" rel="noopener">
+            <div class="tag">Roblox · Gamefam · Nickelodeon</div>
+            <h3>SpongeBob Simulator</h3>
+            <p>Content, level, feature and narrative design for one of Roblox's most recognisable branded experiences, with Nickelodeon's brand team.</p>
+            <div class="meta"><span>Game Designer</span><span class="go">Roblox ↗</span></div>
+          </a>
+          <a class="card" href="https://youtube.com/playlist?list=PL1FHcX8QtVw7IjJNkvFdzetrmzFNkeJAc" target="_blank" rel="noopener">
+            <div class="tag">Mobile · Neon Play · PvP</div>
+            <h3>Rivals Duel: Card Battler</h3>
+            <p>The studio's flagship IP, designed from a blank page to production. I then owned its live-service systems: economy, combat balancing and the battle pass.</p>
+            <div class="meta"><span>Game Designer</span><span class="go">Videos ↗</span></div>
+          </a>
+        </div>
+
+        <div class="clients">
+          <div class="l" id="trusted">Trusted with</div>
+          <ul class="row" aria-labelledby="trusted">
+            <li class="cli skew"><span>Mattel</span></li>
+            <li class="cli skew"><span>Netflix</span></li>
+            <li class="cli skew"><span>Nickelodeon</span></li>
+            <li class="cli skew"><span>Premier League</span></li>
+            <li class="cli skew"><span>Hugo Boss</span></li>
+            <li class="cli skew"><span>Eurovision</span></li>
+            <li class="cli skew"><span>TWICE</span></li>
+            <li class="cli skew"><span>SEGA</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 02 EXPERIENCE -->
+      <section class="pane" id="experience" aria-labelledby="h-exp">
+        <div class="ph">
+          <div class="kick">02 / Experience</div>
+          <h2 id="h-exp">Seven studios.<br><span class="hl skew"><span>One</span></span> throughline.</h2>
+          <p>Every role has come back to the same question: what makes a player stay, and what has to be true underneath for that to happen?</p>
+        </div>
+        <div class="tl">
+          <div class="tr"><div class="yr">Jul – Aug 2026 · Freelance</div><h3>Senior Game Designer / Consultant — <em>Koffeecup</em></h3><p>A six-week contract. Designed the core economy and owned combat balancing across six weapons and four enemy types, then built debug tools that let designers validate builds without engineering.</p></div>
+          <div class="tr"><div class="yr">Aug 2025 – May 2026</div><h3>Lead Game Designer — <em>Karta Games</em></h3><p>Lead designer on branded Roblox and UEFN experiences for Premier League, Eurovision, TWICE and HUGO. Pitched directly to IP stakeholders, mentored junior designers and stepped in as acting Project Manager.</p></div>
+          <div class="tr"><div class="yr">Sep 2024 – Jul 2025</div><h3>Lead Game Designer — <em>Brainspark Games</em></h3><p>Rebuilt a mobile AR learning RPG from a broken design foundation to a shippable game, and set up the studio's design approval and pre-production process.</p></div>
+          <div class="tr"><div class="yr">Jul 2023 – Jun 2024</div><h3>Game Designer — <em>Neon Play</em></h3><p>Designed Rivals Duel from a blank page, owned its live-service systems and built the studio's first live-ops production pipeline.</p></div>
+          <div class="tr"><div class="yr">Oct 2021 – Jul 2023</div><h3>Game Designer — <em>Gamefam</em> · <em>Collision Studios</em></h3><p>Placed at Gamefam through a Collision Studios vendor contract, working on both studios' games at once. At Gamefam: led design on three Mattel He-Man titles, designed for SpongeBob Simulator, and created the GDD template the studio adopted. At Collision: redesigned Terra Alia's FTUE for its Switch relaunch and ran English–French localisation QA.</p></div>
+          <div class="tr"><div class="yr">2018 – 2021</div><h3>Content &amp; Game Designer — <em>Kando Outsourcing</em></h3><p>Narrative, quests, levels and balancing across mobile, PC and VR titles, including Heroes Idle Dungeons and Kando Realm.</p></div>
+          <div class="tr"><div class="yr">Origin</div><h3>0 XP — <em>Self-taught</em></h3><p>No games degree, no industry contacts. Built the portfolio, got the job, then <a href="https://www.amazon.co.uk/dp/B0HCNYW6N8" target="_blank" rel="noopener">wrote the book</a> about how.</p></div>
+        </div>
+      </section>
+
+      <!-- 03 THE CRAFT -->
+      <section class="pane" id="craft" aria-labelledby="h-craft">
+        <div class="ph">
+          <div class="kick">03 / The Craft</div>
+          <h2 id="h-craft">The work<br>before the <span class="hl skew"><span>work</span></span></h2>
+          <p>Teardowns, wireframes and scripts. This is what design looks like before it looks like anything, and it's the part that can't be generated.</p>
+        </div>
+
+        <h3 class="grp">Teardowns</h3>
+        <div class="cards">
+          <a class="card feat" href="work/steal-an-egg-teardown/">
+            <div class="tag">Teardown · Roblox</div>
+            <h3>Steal An Egg</h3>
+            <p>Loop, economy and FTUE of a hit Roblox steal-and-defend game: what it gets right, and the three changes I'd make.</p>
+            <div class="meta"><span>Full breakdown</span><span class="go">Read →</span></div>
+          </a>
+          <a class="card" href="https://lnkd.in/p/eWPSESuD" target="_blank" rel="noopener">
+            <div class="tag">Teardown · Mobile</div>
+            <h3>Star Trek Fleet Command</h3>
+            <p>A first-time user experience teardown of Scopely's mid-core strategy game.</p>
+            <div class="meta"><span>LinkedIn carousel</span><span class="go">View ↗</span></div>
+          </a>
+        </div>
+
+        <h3 class="grp">Writing</h3>
+        <div class="cards">
+          <a class="card" href="https://docs.google.com/presentation/d/107kfNNLRX-X1fLX67UHYGJJ2myi_bk28yTu0emq6yj0/edit?usp=sharing" target="_blank" rel="noopener">
+            <div class="tag">Dialogue · Narrative</div>
+            <h3>Dialogue samples</h3>
+            <p>Scenes from Rivals Duel's tutorial, an original noir-fantasy pilot and an EdTech adaptation of A Midsummer Night's Dream.</p>
+            <div class="meta"><span>Three excerpts</span><span class="go">Read ↗</span></div>
+          </a>
+        </div>
+
+        <h3 class="grp">Process</h3>
+        <div class="proof">
+          <a class="pf" href="assets/img/process/rivalsduel_wireframes_01.jpg">
+            <div class="img"><img src="assets/img/process/rivalsduel_wireframes_01.jpg" alt="Annotated greybox wireframes for Rivals Duel: battlefield, recruit pass, main, store and deck screens, each with a numbered element list." loading="lazy" width="2000" height="1557"></div>
+            <div class="cap"><span>Figma · Annotated greybox</span><b>Rivals Duel screens</b></div>
+          </a>
+          <a class="pf" href="assets/img/process/rivalsduel_flow_01.jpg">
+            <div class="img"><img src="assets/img/process/rivalsduel_flow_01.jpg" alt="Rivals Duel prototype flow in Figma: the FTUE sequence, XP and reward unlocks, then main, shop and deck screens." loading="lazy" width="1626" height="686"></div>
+            <div class="cap"><span>Figma · Prototype flow</span><b>Rivals Duel FTUE</b></div>
+          </a>
+          <a class="pf" href="assets/img/process/spongebobsim_flow_01.jpg">
+            <div class="img"><img src="assets/img/process/spongebobsim_flow_01.jpg" alt="SpongeBob Simulator UI prototype flow in Figma: HUD, pet inventory, upgrades, merge and reward screens." loading="lazy" width="1562" height="856"></div>
+            <div class="cap"><span>Figma · Prototype flow</span><b>SpongeBob Sim UI</b></div>
+          </a>
+        </div>
+
+        <div class="quote"><p>"Handmade over expensive. Expensive things tend to be made from cheap junk these days."</p><span>— Bobby White</span></div>
+      </section>
+
+      <!-- 04 LEADERSHIP -->
+      <section class="pane" id="leadership" aria-labelledby="h-lead">
+        <div class="ph">
+          <div class="kick">04 / Leadership</div>
+          <h2 id="h-lead">Facilitator,<br>not <span class="hl skew"><span>micro-manager</span></span></h2>
+          <p>The part of my record that's easiest to miss. I've led bands, committees, youth clubs and content teams, and in every studio I've ended up building the process as well as the game.</p>
+        </div>
+        <div class="cards">
+          <div class="card"><div class="tag">Pipelines</div><h3>Builds the system</h3><p>Gamefam's studio-wide GDD template. Neon Play's first live-ops pipeline. Brainspark's design approval and pre-production process.</p><div class="meta"><span>Three studios</span></div></div>
+          <div class="card"><div class="tag">Delivery</div><h3>Steps up</h3><p>Acting Project Manager at Karta: daily stand-ups, resourcing and client liaison. At Brainspark, took a broken design foundation to a shippable game.</p><div class="meta"><span>Karta · Brainspark</span></div></div>
+          <div class="card"><div class="tag">People</div><h3>Develops designers</h3><p>Mentored a team of junior designers at Karta, and onboarded a fellow designer in my first role at Kando.</p><div class="meta"><span>From day one</span></div></div>
+          <div class="card"><div class="tag">Front of house</div><h3>Fronts the product</h3><p>Community manager and social lead at Neon Play. Podcasts and influencer campaigns at Collision. Convention showcases at Kando.</p><div class="meta"><span>Public-facing</span></div></div>
+        </div>
+      </section>
+
+      <!-- 05 CONTACT -->
+      <section class="pane" id="contact" aria-labelledby="h-contact">
+        <div class="ph">
+          <div class="kick">05 / Contact</div>
+          <h2 id="h-contact">Let's build<br>something <span class="hl skew"><span>worth</span></span> staying in</h2>
+          <p>Available now for lead and senior design roles, and for contract work with studios and brands who want a game that isn't an advert with a jump button.</p>
+        </div>
+        <div class="acts">
+          <a class="btn p" href="mailto:bobbythewriter1@gmail.com"><span class="inner"><span>Email me</span></span></a>
+          <a class="btn s" href="https://www.linkedin.com/in/bobby-white-0ba5b721b/" target="_blank" rel="noopener"><span class="inner"><span>LinkedIn</span></span></a>
+        </div>
+        <div class="clients">
+          <div class="l" id="elsewhere">Elsewhere</div>
+          <ul class="row" aria-labelledby="elsewhere">
+            <li><a class="cli skew" href="https://www.amazon.co.uk/dp/B0HCNYW6N8" target="_blank" rel="noopener"><span>The book · 0XP</span></a></li>
+            <li><a class="cli skew" href="https://bobbythedesigner1.wordpress.com/" target="_blank" rel="noopener"><span>Blog</span></a></li>
+            <li><a class="cli skew" href="https://www.instagram.com/bdubzplusultra/" target="_blank" rel="noopener"><span>Instagram · what I'm into</span></a></li>
+            <li><a class="cli skew" href="https://bwgamedesigner.itch.io/" target="_blank" rel="noopener"><span>itch.io</span></a></li>
+          </ul>
+        </div>
+      </section>
+
+    </main>
   </div>
-</section>
 
-<!-- SPECIALISMS -->
-<section id="specialisms" style="background:var(--ink); padding:6rem 2rem;">
-  <div style="max-width:1200px; margin:0 auto;">
-    <p style="display:inline-flex; align-items:center; gap:0.5rem; font-size:0.75rem; font-weight:500; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent); margin-bottom:1rem;">
-      <span style="display:block; width:20px; height:1px; background:var(--accent);"></span>
-      Specialisms
-    </p>
-    <h2 style="font-family:'Syne',sans-serif; font-size:clamp(2rem,4vw,3rem); font-weight:800; letter-spacing:-0.03em; color:white; margin-bottom:3rem; line-height:1.05;">
-      What I Do Best
-    </h2>
-
-    <!-- Four top cards -->
-    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:1.5rem;" class="specialisms-top-grid">
-
-      <div class="specialism-card" style="border:1px solid rgba(255,255,255,0.1); border-radius:12px; padding:2rem; transition:border-color 0.2s, background 0.2s; position:relative;" onmouseover="this.style.borderColor='var(--accent)';this.style.background='rgba(200,68,14,0.1)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.1)';this.style.background='transparent'">
-        <div style="font-family:'Syne',sans-serif; font-size:2rem; font-weight:800; color:var(--accent); letter-spacing:-0.03em; line-height:1; margin-bottom:1rem;">01</div>
-        <div style="font-family:'Syne',sans-serif; font-size:1.1rem; font-weight:700; color:white; letter-spacing:-0.02em; margin-bottom:0.625rem;">Pitch & Concept Design</div>
-        <div style="font-size:0.9375rem; color:rgba(245,243,238,0.65); line-height:1.65;">Client-facing decks, activations, event concepts, branded gameplay loops.</div>
-      </div>
-      <div class="specialism-divider"></div>
-
-      <div class="specialism-card" style="border:1px solid rgba(255,255,255,0.1); border-radius:12px; padding:2rem; transition:border-color 0.2s, background 0.2s; position:relative;" onmouseover="this.style.borderColor='var(--accent)';this.style.background='rgba(200,68,14,0.1)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.1)';this.style.background='transparent'">
-        <div style="font-family:'Syne',sans-serif; font-size:2rem; font-weight:800; color:var(--accent); letter-spacing:-0.03em; line-height:1; margin-bottom:1rem;">02</div>
-        <div style="font-family:'Syne',sans-serif; font-size:1.1rem; font-weight:700; color:white; letter-spacing:-0.02em; margin-bottom:0.625rem;">UX/UI & Player Journeys</div>
-        <div style="font-size:0.9375rem; color:rgba(245,243,238,0.65); line-height:1.65;">Figma flows, greybox interfaces, onboarding, FTUE, feature screens.</div>
-      </div>
-      <div class="specialism-divider"></div>
-
-      <div class="specialism-card" style="border:1px solid rgba(255,255,255,0.1); border-radius:12px; padding:2rem; transition:border-color 0.2s, background 0.2s; position:relative;" onmouseover="this.style.borderColor='var(--accent)';this.style.background='rgba(200,68,14,0.1)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.1)';this.style.background='transparent'">
-        <div style="font-family:'Syne',sans-serif; font-size:2rem; font-weight:800; color:var(--accent); letter-spacing:-0.03em; line-height:1; margin-bottom:1rem;">03</div>
-        <div style="font-family:'Syne',sans-serif; font-size:1.1rem; font-weight:700; color:white; letter-spacing:-0.02em; margin-bottom:0.625rem;">Narrative & Quest Design</div>
-        <div style="font-size:0.9375rem; color:rgba(245,243,238,0.65); line-height:1.65;">Dialogue, quest structure, progression tracks, character framing, event narrative.</div>
-      </div>
-      <div class="specialism-divider"></div>
-
-      <div class="specialism-card" style="border:1px solid rgba(255,255,255,0.1); border-radius:12px; padding:2rem; transition:border-color 0.2s, background 0.2s; position:relative;" onmouseover="this.style.borderColor='var(--accent)';this.style.background='rgba(200,68,14,0.1)'" onmouseout="this.style.borderColor='rgba(255,255,255,0.1)';this.style.background='transparent'">
-        <div style="font-family:'Syne',sans-serif; font-size:2rem; font-weight:800; color:var(--accent); letter-spacing:-0.03em; line-height:1; margin-bottom:1rem;">04</div>
-        <div style="font-family:'Syne',sans-serif; font-size:1.1rem; font-weight:700; color:white; letter-spacing:-0.02em; margin-bottom:0.625rem;">Live Game Thinking</div>
-        <div style="font-size:0.9375rem; color:rgba(245,243,238,0.65); line-height:1.65;">Analytics, retention, progression, monetisation, Roblox/UEFN platform design.</div>
-      </div>
-
-    </div>
-
-    <!-- Connector lines SVG — desktop only -->
-    <div class="specialisms-connector" style="position:relative; height:48px; margin:0 0.75rem;" aria-hidden="true">
-      <svg width="100%" height="48" viewBox="0 0 100 48" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-        <line x1="12.5%" y1="0" x2="12.5%" y2="28" stroke="rgba(200,68,14,0.5)" stroke-width="1"/>
-        <line x1="37.5%" y1="0" x2="37.5%" y2="28" stroke="rgba(200,68,14,0.5)" stroke-width="1"/>
-        <line x1="62.5%" y1="0" x2="62.5%" y2="28" stroke="rgba(200,68,14,0.5)" stroke-width="1"/>
-        <line x1="87.5%" y1="0" x2="87.5%" y2="28" stroke="rgba(200,68,14,0.5)" stroke-width="1"/>
-        <line x1="12.5%" y1="28" x2="87.5%" y2="28" stroke="rgba(200,68,14,0.5)" stroke-width="1"/>
-        <line x1="50%" y1="28" x2="50%" y2="48" stroke="rgba(200,68,14,0.5)" stroke-width="1"/>
-      </svg>
-    </div>
-
-    <!-- Connector line — mobile only -->
-    <div class="specialisms-mobile-connector" style="display:none; width:1px; height:1.5rem; background:rgba(200,68,14,0.5); margin:0 auto;" aria-hidden="true"></div>
-
-    <!-- Bottom AI card — full width -->
-    <div style="border:1px solid var(--accent); border-radius:12px; padding:2rem 2.5rem; background:rgba(200,68,14,0.07); display:flex; align-items:flex-start; gap:2rem; flex-wrap:wrap; overflow:hidden; min-width:0;">
-      <div style="flex:1 1 auto; min-width:0;">
-        <div style="font-family:'Syne',sans-serif; font-size:0.7rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); margin-bottom:0.5rem;">Across All Disciplines</div>
-        <div style="font-family:'Syne',sans-serif; font-size:1.25rem; font-weight:800; color:white; letter-spacing:-0.02em; word-break:break-word;">AI-Augmented Workflow</div>
-      </div>
-      <div style="flex:1; min-width:240px; font-size:0.9375rem; color:rgba(245,243,238,0.7); line-height:1.75;">
-        I leverage AI tools across the design process, from rapid prototyping pitch decks and generating first-draft economy and balancing design, to stress-testing systems logic and accelerating documentation. This isn't about replacing craft. It's about removing the friction between idea and execution so more time goes into what actually matters: thoughtful, player-centred design decisions.
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- Add responsive grid rule for specialisms -->
-<style>
-  /* Dividers hidden on desktop — cards are in a grid so dividers would break layout */
-  .specialism-divider {
-    display: none;
-  }
-
-  @media (max-width: 900px) {
-    .specialisms-top-grid {
-      grid-template-columns: repeat(2, 1fr) !important;
-    }
-  }
-
-  @media (max-width: 540px) {
-    .specialisms-top-grid {
-      display: flex !important;
-      flex-direction: column !important;
-      gap: 0 !important;
-    }
-    .specialism-card {
-      width: 100%;
-    }
-    /* Show divider lines between cards on mobile */
-    .specialism-divider {
-      display: block;
-      width: 2px;
-      height: 20px;
-      background: rgba(200,68,14,0.5);
-      margin: 0 auto;
-    }
-    .specialisms-connector { display: none !important; }
-    .specialisms-mobile-connector { display: block !important; }
-  }
-</style>
-
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="section-inner">
-    <p class="section-label fade-in">Career</p>
-    <h2 class="section-title fade-in">Where I've Shipped</h2>
-
-    <div class="exp-grid">
-
-      <div class="exp-item" onclick="toggleExp(this)">
-        <div class="exp-meta">
-          <span class="exp-company">Karta Games</span>
-        </div>
-        <div class="exp-role">Lead Game Designer · London (Remote)</div>
-        <div class="exp-dates">August 2025 – May 2026</div>
-        <button class="exp-expand" tabindex="-1">
-          Details
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <div class="exp-detail">
-          <ul class="exp-bullets">
-            <li>Manage and mentor a team of junior game designers, developing in-house practices and supporting career growth</li>
-            <li>Concepted and pitched to world-renowned IP stakeholders to secure contracts and design buy-in</li>
-            <li>Conducted workshops on Roblox platform understanding, brand recognition and cross-discipline alignment</li>
-            <li>Stepped in as Acting Project Manager, running daily stand-ups, managing resources and liaising with clients</li>
-            <li>Projects include: TWICE Square, TWICE Arena, Planet Hugo: Fashion Labs, Dribble Dash (Premier League), Beat Festival</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="exp-item" onclick="toggleExp(this)">
-        <div class="exp-meta">
-          <span class="exp-company">Brainspark Games</span>
-        </div>
-        <div class="exp-role">Lead Game Designer · London (Remote / Hybrid)</div>
-        <div class="exp-dates">August 2024 – July 2025</div>
-        <button class="exp-expand" tabindex="-1">
-          Details
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <div class="exp-detail">
-          <ul class="exp-bullets">
-            <li>Rebuilt the game's design from the ground up: core loops, feature mechanics and fundamental UX for an AR learning RPG</li>
-            <li>Implemented design approval processes and pre-production pipeline from scratch</li>
-            <li>Adapted curriculum content from Subject Matter Experts into fun, narrative-driven minigames</li>
-            <li>Crafted UX/UI wireframe prototypes and collaborated closely with art and engineering departments</li>
-            <li>Improved studio development processes, cross-department collaboration and culture</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="exp-item" onclick="toggleExp(this)">
-        <div class="exp-meta">
-          <span class="exp-company">Neon Play</span>
-        </div>
-        <div class="exp-role">Game Designer · Cirencester (Remote)</div>
-        <div class="exp-dates">July 2023 – June 2024</div>
-        <button class="exp-expand" tabindex="-1">
-          Details
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <div class="exp-detail">
-          <ul class="exp-bullets">
-            <li>Designed the flagship IP concept from scratch: Rivals Duel, a mobile PvP card battler</li>
-            <li>Overhauled the studio's monetisation strategy using Roblox monetisation expertise</li>
-            <li>Led UX/UI wireframing and FTUE improvements across the studio's catalogue</li>
-            <li>Served as Community Manager and Social Media face for the expanding Discord</li>
-            <li>Developed the studio's first major live-ops production pipeline</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="exp-item" onclick="toggleExp(this)">
-        <div class="exp-meta">
-          <span class="exp-company">Gamefam</span>
-        </div>
-        <div class="exp-role">Game Designer · Los Angeles, USA (Remote)</div>
-        <div class="exp-dates">October 2021 – July 2023</div>
-        <button class="exp-expand" tabindex="-1">
-          Details
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <div class="exp-detail">
-          <ul class="exp-bullets">
-            <li>Led design on He-Man and the Masters of the Universe, He-Man Battle Sim, He-Man Arena Fighter on Roblox</li>
-            <li>Content, level, feature, narrative design for SpongeBob Simulator on Roblox</li>
-            <li>Liaised directly with Mattel brand stakeholders on creative direction</li>
-            <li>Play-tested and captured marketing assets for Hot Wheels: Open World</li>
-            <li>Created a game design documentation template that vastly improved studio-wide systems</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="exp-item" onclick="toggleExp(this)">
-        <div class="exp-meta">
-          <span class="exp-company">Collision Studios</span>
-        </div>
-        <div class="exp-role">Game Designer · USA (Remote Contractor)</div>
-        <div class="exp-dates">October 2021 – July 2023</div>
-        <button class="exp-expand" tabindex="-1">
-          Details
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <div class="exp-detail">
-          <ul class="exp-bullets">
-            <li>Redesigned tutorial and FTUE for the soft relaunch of Terra Alia (language learning RPG) and its Nintendo Switch release</li>
-            <li>Narrative dialogue improvements and localisation QA (English to French)</li>
-            <li>Managed influencer integrations and UGC campaigns, driving high-volume impressions</li>
-            <li>Copywriting for the game's advertising campaign</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="exp-item" onclick="toggleExp(this)">
-        <div class="exp-meta">
-          <span class="exp-company">Kando Outsourcing</span>
-        </div>
-        <div class="exp-role">Content Designer & Game Designer</div>
-        <div class="exp-dates">Earlier career</div>
-        <button class="exp-expand" tabindex="-1">
-          Details
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-        <div class="exp-detail">
-          <ul class="exp-bullets">
-            <li>Narrative design, quest design, enemy naming, item naming, UI wireframing and balancing for Heroes Idle Dungeons (mobile)</li>
-            <li>Onboarded and mentored a fellow designer, collaborating on narrative and quest design</li>
-            <li>Feature mechanics, level design, narrative and convention showcasing for Super Undercover Slime Agent 2</li>
-            <li>Concept, documentation and VR wave shooter design for Everything Against Us, showcased at gaming conventions</li>
-            <li>Mentored a junior designer in systems, feature and narrative design principles</li>
-          </ul>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="section-inner">
-    <p class="section-label fade-in">Toolkit</p>
-    <h2 class="section-title fade-in">What I Bring</h2>
-    <div class="skills-grid">
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">✦</div>
-            <div class="skill-name">Narrative Design</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>He-Man Battle Simulator</li>
-            <li>Dead of the Sea</li>
-            <li>Heroes Idle Dungeons</li>
-            <li>Everything Against Us</li>
-            <li>Brainspark Games</li>
-            <li>TWICE Arena</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">◈</div>
-            <div class="skill-name">UX / UI Design</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>SpongeBob Simulator</li>
-            <li>Heroes Idle Dungeons</li>
-            <li>Everything Against Us</li>
-            <li>Rivals Duel: Card Battler</li>
-            <li>Brainspark Games</li>
-            <li>TWICE Arena</li>
-            <li>Dribble Dash (Premier League)</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">⬡</div>
-            <div class="skill-name">Level Design</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>He-Man Battle Simulator</li>
-            <li>Brainspark Games</li>
-            <li>Dribble Dash (Premier League)</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">✎</div>
-            <div class="skill-name">Game Writing</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>Dead of the Sea</li>
-            <li>Rivals Duel: Card Battler</li>
-            <li>Brainspark Games</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">⊛</div>
-            <div class="skill-name">FTUE & Tutorial Design</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>Heroes Idle Dungeons</li>
-            <li>Terra Alia</li>
-            <li>He-Man Battle Simulator</li>
-            <li>Rivals Duel: Card Battler</li>
-            <li>Brainspark Games</li>
-            <li>Dribble Dash (Premier League)</li>
-            <li>Southbank Beat Festival</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">₿</div>
-            <div class="skill-name">Monetisation Design</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>Rivals Duel: Card Battler</li>
-            <li>TWICE Arena</li>
-            <li>Planet Hugo: Fashion Labs</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">⟳</div>
-            <div class="skill-name">Live Ops Design</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>Rivals Duel: Card Battler</li>
-            <li>TWICE Arena</li>
-            <li>Planet Hugo: Fashion Labs</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">⊕</div>
-            <div class="skill-name">Quest Design</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>Heroes Idle Dungeons</li>
-            <li>Brainspark Games</li>
-            <li>TWICE Arena</li>
-            <li>Planet Hugo: Fashion Labs</li>
-            <li>Southbank Beat Festival</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">◱</div>
-            <div class="skill-name">World & Content Design</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>Heroes Idle Dungeons</li>
-            <li>He-Man Battle Simulator</li>
-            <li>SpongeBob Simulator</li>
-            <li>Rivals Duel: Card Battler</li>
-            <li>Brainspark Games</li>
-            <li>TWICE Arena</li>
-            <li>Dribble Dash (Premier League)</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">⚙</div>
-            <div class="skill-name">Roblox Studio</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>He-Man Battle Simulator</li>
-            <li>SpongeBob Simulator</li>
-            <li>Brainspark Games</li>
-            <li>TWICE Arena</li>
-            <li>Planet Hugo: Fashion Labs</li>
-            <li>Dribble Dash (Premier League)</li>
-            <li>Southbank Beat Festival</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">△</div>
-            <div class="skill-name">Unity</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>Heroes Idle Dungeons</li>
-            <li>Kando Realm</li>
-            <li>Everything Against Us</li>
-            <li>Rivals Duel: Card Battler</li>
-            <li>Brainspark Games</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">⬚</div>
-            <div class="skill-name">Figma</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>He-Man Battle Simulator</li>
-            <li>SpongeBob Simulator</li>
-            <li>Dead of the Sea</li>
-            <li>Everything Against Us</li>
-            <li>Rivals Duel: Card Battler</li>
-            <li>Brainspark Games</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">♟</div>
-            <div class="skill-name">Game Design Documentation</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>All Projects</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">◎</div>
-            <div class="skill-name">Community Management</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>Terra Alia</li>
-            <li>Rivals Duel: Card Battler</li>
-            <li>TWICE Arena</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">⊞</div>
-            <div class="skill-name">Content Marketing</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>Rivals Duel: Card Battler</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">◉</div>
-            <div class="skill-name">UEFN</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>Under NDA</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">⬟</div>
-            <div class="skill-name">Meta Horizon Worlds</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>Wasteland King</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="skill-card fade-in" onclick="toggleSkill(this)">
-        <div class="skill-card-header">
-          <div class="skill-card-left">
-            <div class="skill-icon">⟡</div>
-            <div class="skill-name">Vibe Coding</div>
-          </div>
-          <svg class="skill-chevron" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        <div class="skill-projects">
-          <ul>
-            <li>Wasteland King (play testing tools and bug fixes)</li>
-          </ul>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="section-inner">
-    <p class="section-label fade-in">Work</p>
-    <h2 class="section-title fade-in">Game Worlds I've Shaped</h2>
-    <div class="projects-grid">
-
-      <a class="project-card fade-in" href="https://www.roblox.com/games/12202678406/TWICE-ARENA" target="_blank" rel="noopener">
-        <div class="project-tag">Roblox · Karta Games</div>
-        <div class="project-title">TWICE Square / TWICE Arena</div>
-        <div class="project-studio">Lead Game Designer</div>
-        <div class="project-desc">Branded Roblox experiences for global K-pop supergroup TWICE. Concept, design, and client management working directly with the brand.</div>
-        <div class="project-chips">
-          <span class="chip">Brand IP</span>
-          <span class="chip">Concept Design</span>
-          <span class="chip">Client Relations</span>
-        </div>
-        <div class="project-link-hint">Play on Roblox ↗</div>
-      </a>
-
-      <a class="project-card fade-in" href="https://www.roblox.com/games/16354460415/PLANET-HUGO-Fashion-Lab" target="_blank" rel="noopener">
-        <div class="project-tag">Roblox · Karta Games</div>
-        <div class="project-title">Planet Hugo: Fashion Labs</div>
-        <div class="project-studio">Lead Game Designer</div>
-        <div class="project-desc">Branded fashion and lifestyle experience on Roblox. Concept, design and client management, delivering a creative world that matched the Hugo Boss brand vision.</div>
-        <div class="project-chips">
-          <span class="chip">Hugo Boss IP</span>
-          <span class="chip">Fashion / Lifestyle</span>
-          <span class="chip">Concept Design</span>
-          <span class="chip">Client Relations</span>
-        </div>
-        <div class="project-link-hint">Play on Roblox ↗</div>
-      </a>
-
-      <a class="project-card fade-in" href="https://www.roblox.com/games/109361054253806/Dribble-Dash" target="_blank" rel="noopener">
-        <div class="project-tag">Roblox · Karta Games</div>
-        <div class="project-title">Dribble Dash (Premier League)</div>
-        <div class="project-studio">Lead Game Designer</div>
-        <div class="project-desc">Official Premier League experience on Roblox. Fast-paced football gameplay designed to capture the energy of the Premier League brand for a global Roblox audience.</div>
-        <div class="project-chips">
-          <span class="chip">Premier League IP</span>
-          <span class="chip">Sports</span>
-          <span class="chip">Feature Design</span>
-          <span class="chip">Client Relations</span>
-        </div>
-        <div class="project-link-hint">Play on Roblox ↗</div>
-      </a>
-
-      <a class="project-card fade-in" href="https://www.roblox.com/games/12396541791/He-Man-Combat-Simulator" target="_blank" rel="noopener">
-        <div class="project-tag">Roblox · Gamefam</div>
-        <div class="project-title">He-Man and the Masters of the Universe</div>
-        <div class="project-studio">Game Designer</div>
-        <div class="project-desc">Three iterative He-Man experiences (main world, Battle Sim, Arena Fighter). Led balancing, narrative, and level design liaising with the Mattel brand team throughout.</div>
-        <div class="project-chips">
-          <span class="chip">Mattel IP</span>
-          <span class="chip">Narrative</span>
-          <span class="chip">Level Design</span>
-          <span class="chip">Balancing</span>
-        </div>
-        <div class="project-link-hint">Play on Roblox ↗</div>
-      </a>
-
-      <a class="project-card fade-in" href="https://youtube.com/playlist?list=PL1FHcX8QtVw7IjJNkvFdzetrmzFNkeJAc&si=dCi2S3B2yVbIxTVL" target="_blank" rel="noopener">
-        <div class="project-tag">Mobile · Neon Play</div>
-        <div class="project-title">Rivals Duel: Card Battler</div>
-        <div class="project-studio">Game Designer (Concept to Production)</div>
-        <div class="project-desc">Studio flagship IP designed from scratch. Full economy, UX/UI, character design, live ops pipeline and community management. Also led the social media marketing.</div>
-        <div class="project-chips">
-          <span class="chip">PvP Card Battler</span>
-          <span class="chip">Economy Design</span>
-          <span class="chip">Live Ops</span>
-          <span class="chip">UX/UI</span>
-        </div>
-        <div class="project-link-hint">Watch on YouTube ↗</div>
-      </a>
-
-      <a class="project-card fade-in" href="https://store.steampowered.com/app/1183580/Terra_Alia_The_Language_Discovery_RPG/" target="_blank" rel="noopener">
-        <div class="project-tag">PC / Switch · Collision Studios</div>
-        <div class="project-title">Terra Alia</div>
-        <div class="project-studio">Game Designer (Relaunch and Switch Port)</div>
-        <div class="project-desc">Narrative improvements, FTUE redesign, localisation QA and influencer campaign management for the soft relaunch and Switch release of this language-learning RPG.</div>
-        <div class="project-chips">
-          <span class="chip">FTUE Design</span>
-          <span class="chip">Localisation QA</span>
-          <span class="chip">Influencer Marketing</span>
-        </div>
-        <div class="project-link-hint">View on Steam ↗</div>
-      </a>
-
-      <a class="project-card fade-in" href="https://www.roblox.com/games/14696958202/SpongeBob-Simulator" target="_blank" rel="noopener">
-        <div class="project-tag">Roblox · Gamefam</div>
-        <div class="project-title">SpongeBob Simulator</div>
-        <div class="project-studio">Game Designer</div>
-        <div class="project-desc">Content, level and narrative design for one of Roblox's most recognisable branded IP experiences. Worked closely with the Nickelodeon brand team on creative direction.</div>
-        <div class="project-chips">
-          <span class="chip">Nickelodeon IP</span>
-          <span class="chip">Content Design</span>
-          <span class="chip">Narrative</span>
-        </div>
-        <div class="project-link-hint">Play on Roblox ↗</div>
-      </a>
-
-      <a class="project-card fade-in" href="https://brainsparkgames.com/" target="_blank" rel="noopener">
-        <div class="project-tag">Mobile · Brainspark Games</div>
-        <div class="project-title">RPG + AR Learning Platform</div>
-        <div class="project-studio">Lead Game Designer</div>
-        <div class="project-desc">Built the game's design entirely from scratch. UK curriculum-aligned content adapted with Subject Matter Experts into an engaging AR RPG experience on mobile.</div>
-        <div class="project-chips">
-          <span class="chip">Mobile / AR</span>
-          <span class="chip">EdTech</span>
-          <span class="chip">Curriculum Design</span>
-          <span class="chip">UX/UI</span>
-        </div>
-        <div class="project-link-hint">Visit Brainspark Games ↗</div>
-      </a>
-
-      <a class="project-card fade-in" href="https://store.steampowered.com/app/3017040/Kando_Realm/" target="_blank" rel="noopener">
-        <div class="project-tag">PC · Kando Outsourcing</div>
-        <div class="project-title">Kando Realm</div>
-        <div class="project-studio">Content Designer</div>
-        <div class="project-desc">Indie MMO RPG on PC. Contributed to playtesting, QA and narrative design feedback, helping shape the world and story of this ambitious independent project.</div>
-        <div class="project-chips">
-          <span class="chip">MMO RPG</span>
-          <span class="chip">Narrative Feedback</span>
-          <span class="chip">QA</span>
-          <span class="chip">Playtesting</span>
-        </div>
-        <div class="project-link-hint">View on Steam ↗</div>
-      </a>
-
-      <div class="project-card fade-in">
-        <div class="project-tag">VR · Kando Outsourcing</div>
-        <div class="project-title">Everything Against Us</div>
-        <div class="project-studio">Game Designer</div>
-        <div class="project-desc">VR wave shooter experience showcased and monetised at gaming conventions. Responsible for concept, documentation, playtesting and mentoring a junior designer.</div>
-        <div class="project-chips">
-          <span class="chip">VR</span>
-          <span class="chip">Convention Showcase</span>
-          <span class="chip">Mentoring</span>
-        </div>
-      </div>
-
-      <div class="project-card fade-in">
-        <div class="project-tag">Mobile · Kando Outsourcing</div>
-        <div class="project-title">Heroes Idle Dungeons</div>
-        <div class="project-studio">Content Designer and Game Designer</div>
-        <div class="project-desc">Full narrative design, quest design, item naming, UI wireframing, balancing and mobile optimisation playtesting. Onboarded another designer and collaborated throughout.</div>
-        <div class="project-chips">
-          <span class="chip">Idle RPG</span>
-          <span class="chip">Narrative</span>
-          <span class="chip">Quest Design</span>
-          <span class="chip">UI Wireframing</span>
-        </div>
-      </div>
-
-      <a class="project-card fade-in" href="https://youtu.be/-sriaa4P2YE?si=B0ely0xp7omqhx7X" target="_blank" rel="noopener">
-        <div class="project-tag">Roblox · Karta Games</div>
-        <div class="project-title">My Eurovision Party 2026</div>
-        <div class="project-studio">Lead Game Designer</div>
-        <div class="project-desc">Oversaw the full project from pitch to implementation and live ops. Delivered 2 semi-final live events, the grand final and additional meet and greet experiences — all within an official Eurovision branded Roblox world.</div>
-        <div class="project-chips">
-          <span class="chip">Eurovision IP</span>
-          <span class="chip">Live Events</span>
-          <span class="chip">Pitch to Ship</span>
-          <span class="chip">Live Ops</span>
-          <span class="chip">Client Relations</span>
-        </div>
-        <div class="project-link-hint">Watch Trailer ↗</div>
-      </a>
-
-      <a class="project-card fade-in" href="https://horizon.meta.com/world/1200199839844986/?target=eclipse&amp;release_channel_id=1560613785572239&amp;hwsh=jjCqcWKaui&amp;utm_source=twilight&amp;utm_medium=SHARE&amp;utm_parent=SHARING&amp;utm_cohort=ORGANIC_UNKNOWN" target="_blank" rel="noopener">
-        <div class="project-tag">Meta Horizon</div>
-        <div class="project-title">Wasteland King</div>
-        <div class="project-studio">Game Designer</div>
-        <div class="project-desc">Designed the economy, balancing, levels and UX/UI for Wasteland King, and vibe coded play testing tools and bug fixes. Now released on the Meta Horizon platform.</div>
-        <div class="project-chips">
-          <span class="chip">Economy Design</span>
-          <span class="chip">Balancing</span>
-          <span class="chip">Level Design</span>
-          <span class="chip">UX/UI Design</span>
-          <span class="chip">Vibe Coding</span>
-        </div>
-        <div class="project-link-hint">Play on Meta Horizon ↗</div>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="section-inner">
-    <div class="about-grid">
-      <div class="about-text">
-        <p class="section-label fade-in">About</p>
-        <h2 class="section-title fade-in" style="margin-bottom: 1.5rem;">A Designer Who Cares About the Player</h2>
-        <p>My core passion has always been narrative, from my work on a Visual Novel QA, to VR game writing, to the quest and dialogue systems that shaped successful Roblox worlds and mobile games. I believe stories make systems feel meaningful.</p>
-        <p>Beyond writing, I bring a cross-disciplinary perspective: I've wired UX prototypes in Figma, sat in engineering standups, managed influencer campaigns, run live ops pipelines and covered for producers. I know what a game needs to actually ship, and I know how to make the team around me better.</p>
-        <p>I've worked with some of the most recognisable IPs in the world, including Mattel, Nickelodeon and global music acts, and I understand how to balance creative vision with stakeholder requirements.</p>
-      </div>
-
-      <div class="about-highlights fade-in">
-        <div class="highlight-item">
-          <div class="highlight-num">01</div>
-          <div class="highlight-text">
-            <strong>Narrative at the Core</strong>
-            <span>From VR shooters to idle mobile RPGs, every experience I touch gets a story worth following.</span>
-          </div>
-        </div>
-        <div class="highlight-item">
-          <div class="highlight-num">02</div>
-          <div class="highlight-text">
-            <strong>Cross-Studio Leadership</strong>
-            <span>Mentored junior designers, built design documentation systems, and covered PM duties when the team needed it.</span>
-          </div>
-        </div>
-        <div class="highlight-item">
-          <div class="highlight-num">03</div>
-          <div class="highlight-text">
-            <strong>Brand IP Experience</strong>
-            <span>Shipped experiences for Mattel, Nickelodeon, Premier League and major music acts on Roblox and beyond.</span>
-          </div>
-        </div>
-        <div class="highlight-item">
-          <div class="highlight-num">04</div>
-          <div class="highlight-text">
-            <strong>Full-Spectrum Design</strong>
-            <span>Concept → documentation → wireframes → implementation liaison → playtesting → live ops. I cover the whole pipeline.</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- BOOK -->
-<section id="book" style="background:var(--ink); padding:6rem 2rem;">
-  <div style="max-width:900px; margin:0 auto;">
-
-    <p style="display:inline-flex; align-items:center; gap:0.5rem; font-size:0.75rem; font-weight:500; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent); margin-bottom:1rem;">
-      <span style="display:block; width:20px; height:1px; background:var(--accent);"></span>
-      Published Author
-    </p>
-
-    <h2 style="font-family:'Syne',sans-serif; font-size:clamp(1.5rem,3vw,2.25rem); font-weight:800; letter-spacing:-0.03em; color:white; line-height:1.1; margin-bottom:0.75rem;">
-      How I Got into the Games Industry with 0XP
-    </h2>
-    <p style="font-family:'DM Sans',sans-serif; font-size:1rem; font-style:italic; color:rgba(245,243,238,0.5); margin-bottom:3rem; font-weight:300;">
-      No Saves and Zero Deaths
-    </p>
-
-    <div style="border-left:2px solid var(--accent); padding-left:2rem; margin-bottom:3rem;">
-      <p style="font-family:'DM Sans',sans-serif; font-size:1.125rem; line-height:1.85; color:rgba(245,243,238,0.85); font-weight:300; font-style:italic; margin-bottom:1.5rem;">
-        "You do not need permission to begin working like a Game Designer.
-      </p>
-      <p style="font-family:'DM Sans',sans-serif; font-size:1.125rem; line-height:1.85; color:rgba(245,243,238,0.85); font-weight:300; font-style:italic; margin-bottom:1.5rem;">
-        The first step was not waiting for someone to give me a job title. It was identifying the work a Game Designer was expected to do and finding ways to practise it before I was employed.
-      </p>
-      <p style="font-family:'DM Sans',sans-serif; font-size:1.125rem; line-height:1.85; color:rgba(245,243,238,0.85); font-weight:300; font-style:italic; margin-bottom:1.5rem;">
-        None of that made me an experienced professional overnight, but it gave me evidence. Instead of asking an employer to believe that I could become a Game Designer, I could begin showing them how I already thought and worked like one.
-      </p>
-      <p style="font-family:'DM Sans',sans-serif; font-size:1.125rem; line-height:1.85; color:rgba(245,243,238,0.85); font-weight:300; font-style:italic;">
-        The challenge was not inventing an entirely new professional identity. It was learning how to translate what I already knew into the language and practical requirements of game development."
-      </p>
-    </div>
-
-    <div style="display:flex; gap:1rem; flex-wrap:wrap; align-items:center;">
-      <a href="https://www.amazon.co.uk/dp/B0HCNYW6N8" target="_blank" rel="noopener"
-        style="display:inline-flex; align-items:center; gap:0.625rem; background:var(--accent); color:white; padding:0.875rem 2rem; border-radius:100px; text-decoration:none; font-family:'DM Sans',sans-serif; font-weight:500; font-size:0.9375rem; transition:background 0.2s, transform 0.15s;"
-        onmouseover="this.style.background='#8f2d07'; this.style.transform='translateY(-1px)'"
-        onmouseout="this.style.background='var(--accent)'; this.style.transform='none'">
-        Paperback
-      </a>
-      <a href="https://amzn.eu/d/02AMpca2" target="_blank" rel="noopener"
-        style="display:inline-flex; align-items:center; gap:0.625rem; background:var(--accent); color:white; padding:0.875rem 2rem; border-radius:100px; text-decoration:none; font-family:'DM Sans',sans-serif; font-weight:500; font-size:0.9375rem; transition:background 0.2s, transform 0.15s;"
-        onmouseover="this.style.background='#8f2d07'; this.style.transform='translateY(-1px)'"
-        onmouseout="this.style.background='var(--accent)'; this.style.transform='none'">
-        Kindle
-      </a>
-    </div>
-
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="contact-inner">
-    <p class="section-label">Contact</p>
-    <h2 class="contact-title">Let's Make<br>Something <em>Great</em></h2>
-    <p class="contact-sub">
-      Whether you're building the next big Roblox experience, a mobile narrative game or anything in between, I'd love to hear about it.
-    </p>
-    <div class="contact-links">
-      <a href="mailto:bobbythewriter1@gmail.com" class="btn-primary" style="display:inline-flex; align-items:center; gap:0.625rem;">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M22 6l-10 7L2 6" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        Email Me
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer style="background:var(--ink); padding:3rem 2rem 2rem; text-align:center;">
-  <div style="max-width:600px; margin:0 auto;">
-
-    <p style="font-size:0.8125rem; color:rgba(245,243,238,0.4); margin-bottom:2rem; letter-spacing:0.04em; text-transform:uppercase;">Connect</p>
-
-    <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap; margin-bottom:2.5rem;">
-
-      <!-- LinkedIn -->
-      <a href="https://www.linkedin.com/in/bobby-white-0ba5b721b/" target="_blank" rel="noopener" title="LinkedIn" style="display:flex; align-items:center; justify-content:center; width:48px; height:48px; border-radius:12px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1); transition:background 0.2s, border-color 0.2s; text-decoration:none;"
-        onmouseover="this.style.background='rgba(200,68,14,0.2)'; this.style.borderColor='var(--accent)'"
-        onmouseout="this.style.background='rgba(255,255,255,0.06)'; this.style.borderColor='rgba(255,255,255,0.1)'">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="rgba(245,243,238,0.7)" xmlns="http://www.w3.org/2000/svg">
-          <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
-          <circle cx="4" cy="4" r="2"/>
-        </svg>
-      </a>
-
-      <!-- Instagram -->
-      <a href="https://www.instagram.com/bdubzplusultra/" target="_blank" rel="noopener" title="Instagram" style="display:flex; align-items:center; justify-content:center; width:48px; height:48px; border-radius:12px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1); transition:background 0.2s, border-color 0.2s; text-decoration:none;"
-        onmouseover="this.style.background='rgba(200,68,14,0.2)'; this.style.borderColor='var(--accent)'"
-        onmouseout="this.style.background='rgba(255,255,255,0.06)'; this.style.borderColor='rgba(255,255,255,0.1)'">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect x="2" y="2" width="20" height="20" rx="5" stroke="rgba(245,243,238,0.7)" stroke-width="1.5"/>
-          <circle cx="12" cy="12" r="4" stroke="rgba(245,243,238,0.7)" stroke-width="1.5"/>
-          <circle cx="17.5" cy="6.5" r="1" fill="rgba(245,243,238,0.7)"/>
-        </svg>
-      </a>
-
-      <!-- WordPress / Blog -->
-      <a href="https://bobbythedesigner1.wordpress.com/" target="_blank" rel="noopener" title="Blog" style="display:flex; align-items:center; justify-content:center; width:48px; height:48px; border-radius:12px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1); transition:background 0.2s, border-color 0.2s; text-decoration:none;"
-        onmouseover="this.style.background='rgba(200,68,14,0.2)'; this.style.borderColor='var(--accent)'"
-        onmouseout="this.style.background='rgba(255,255,255,0.06)'; this.style.borderColor='rgba(255,255,255,0.1)'">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="12" cy="12" r="10" stroke="rgba(245,243,238,0.7)" stroke-width="1.5"/>
-          <path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20" stroke="rgba(245,243,238,0.7)" stroke-width="1.5" stroke-linecap="round"/>
-        </svg>
-      </a>
-
-      <!-- Amazon Author -->
-      <a href="https://www.amazon.com/stores/Bobby-White/author/B0HBLJKJ53" target="_blank" rel="noopener" title="Amazon Author Page" style="display:flex; align-items:center; justify-content:center; width:48px; height:48px; border-radius:12px; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1); transition:background 0.2s, border-color 0.2s; text-decoration:none;"
-        onmouseover="this.style.background='rgba(200,68,14,0.2)'; this.style.borderColor='var(--accent)'"
-        onmouseout="this.style.background='rgba(255,255,255,0.06)'; this.style.borderColor='rgba(255,255,255,0.1)'">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M3 18.5c3.5 2 7.5 2.5 11.5 1 1.5-.6 3-1.5 4-2.5" stroke="rgba(245,243,238,0.7)" stroke-width="1.5" stroke-linecap="round"/>
-          <path d="M16.5 18.5l2-1-.5 2" stroke="rgba(245,243,238,0.7)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M7 13c0-2.8 2.2-5 5-5s5 2.2 5 5c0 1.5-.7 2.9-1.7 3.8" stroke="rgba(245,243,238,0.7)" stroke-width="1.5" stroke-linecap="round"/>
-          <path d="M9.5 10.5C10 9.6 10.9 9 12 9" stroke="rgba(245,243,238,0.7)" stroke-width="1.5" stroke-linecap="round"/>
-        </svg>
-      </a>
-
-    </div>
-
-    <p style="font-size:0.75rem; color:rgba(245,243,238,0.25); letter-spacing:0.02em;">© 2026 Bobby White · Game Designer · Built with purpose.</p>
-  </div>
-</footer>
-
-<script>
-  // Nav toggle
-  function toggleMenu() {
-    const nav = document.getElementById('navLinks');
-    const backdrop = document.getElementById('navBackdrop');
-    const isOpen = nav.classList.toggle('open');
-    backdrop.style.display = isOpen ? 'block' : 'none';
-  }
-  function closeMenu() {
-    document.getElementById('navLinks').classList.remove('open');
-    document.getElementById('navBackdrop').style.display = 'none';
-  }
-
-  // Skill card toggle
-  function toggleSkill(el) {
-    const wasOpen = el.classList.contains('open');
-    document.querySelectorAll('.skill-card.open').forEach(c => c.classList.remove('open'));
-    if (!wasOpen) el.classList.add('open');
-  }
-
-  // Experience accordion
-  function toggleExp(el) {
-    const wasOpen = el.classList.contains('open');
-    document.querySelectorAll('.exp-item.open').forEach(i => i.classList.remove('open'));
-    if (!wasOpen) el.classList.add('open');
-  }
-
-  // Scroll fade-in
-  function initFadeIn() {
-    const els = document.querySelectorAll('.fade-in');
-    if (!('IntersectionObserver' in window)) {
-      els.forEach(el => el.classList.add('visible'));
-      return;
-    }
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          e.target.classList.add('visible');
-          observer.unobserve(e.target);
-        }
-      });
-    }, { threshold: 0.08 });
-    els.forEach(el => observer.observe(el));
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initFadeIn);
-  } else {
-    initFadeIn();
-  }
-</script>
+  <footer class="bot" aria-hidden="true">
+    <div class="hint"><span class="key">↑</span><span class="key">↓</span> Navigate</div>
+    <div class="hint"><span class="key">⏎</span> Select</div>
+    <div class="hint"><span class="key">Esc</span> Back</div>
+    <div class="hint"><span class="key">M</span> Mute</div>
+    <div class="sp"></div>
+    <div class="now" id="now">01 · Selected Work</div>
+  </footer>
+</div>
+
+<script src="assets/js/main.js"></script>
 </body>
 </html>
