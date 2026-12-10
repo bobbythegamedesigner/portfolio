@@ -415,3 +415,11 @@ button.btn{border:0;background:transparent;cursor:pointer;padding:0;font:inherit
 .process.five{grid-template-columns:repeat(5,minmax(0,1fr))}
 .process b{display:block;font-family:var(--display);font-weight:400;font-size:17px;text-transform:uppercase;letter-spacing:.02em;margin-bottom:4px}
 @media (max-width:860px){.process.five{grid-template-columns:1fr}}
+
+/* teardown observations: what I saw → the fix */
+.obs{list-style:none;margin-top:18px;display:flex;flex-direction:column;gap:12px;counter-reset:obs}
+.obs li{background:var(--panel-2);border:1px solid var(--line);padding:14px 16px 14px 48px;position:relative;font-size:14.5px;color:var(--body);line-height:1.6;counter-increment:obs}
+.obs li:before{content:counter(obs,decimal-leading-zero);position:absolute;left:14px;top:13px;font-family:var(--display);font-size:18px;color:var(--purple-lit)}
+.obs b{color:var(--bone)}
+.obs .fix{display:block;margin-top:8px;padding-top:8px;border-top:1px solid var(--line);color:var(--bone)}
+.obs .fix em{font-style:normal;font-family:var(--hud);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--flash);margin-right:8px}
