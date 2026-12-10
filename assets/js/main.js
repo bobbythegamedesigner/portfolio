@@ -26,6 +26,12 @@
     a.addEventListener('click', function () { setView(a.getAttribute('data-view')); });
   });
 
+  /* ---- CV request: confirmation after FormSubmit redirects back ---- */
+  if (/[?&]cv=sent/.test(location.search)) {
+    var sent = document.getElementById('cv-sent'), row = document.querySelector('.cv-row');
+    if (sent) { sent.hidden = false; if (row) row.hidden = true; }
+  }
+
   if (!root.classList.contains('mm')) return;
   if (!window.matchMedia('(min-width:900px) and (min-height:560px)').matches) return;
 
