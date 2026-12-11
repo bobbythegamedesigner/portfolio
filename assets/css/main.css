@@ -423,3 +423,18 @@ button.btn{border:0;background:transparent;cursor:pointer;padding:0;font:inherit
 .obs b{color:var(--bone)}
 .obs .fix{display:block;margin-top:8px;padding-top:8px;border-top:1px solid var(--line);color:var(--bone)}
 .obs .fix em{font-style:normal;font-family:var(--hud);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--flash);margin-right:8px}
+
+/* data tables inside work samples */
+.dtab{width:100%;border-collapse:collapse;margin-top:22px;font-size:14px}
+.dtab caption{text-align:left;font-family:var(--hud);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--flash);padding-bottom:10px}
+.dtab th{text-align:left;font-family:var(--hud);font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding:10px 12px;background:var(--panel);border-bottom:1px solid var(--line)}
+.dtab td{padding:11px 12px;border-bottom:1px solid var(--line);color:var(--body);line-height:1.5;vertical-align:top}
+.dtab td:first-child{color:var(--bone);font-weight:600}
+.dtab tbody tr{background:var(--panel-2)}
+/* full-width pitch figure */
+.pitch{padding:48px 0;border-bottom:1px solid var(--line)}
+.pitch h2{font-family:var(--display);font-weight:400;font-size:clamp(28px,3.6vw,42px);text-transform:uppercase;line-height:1}
+.pitch figure{margin-top:26px}
+.pitch img{border:1px solid var(--line);width:100%;height:auto}
+@media (max-width:700px){.pitch figure{max-width:440px}}
+.aside{margin-top:14px;font-size:13px;color:var(--mute);line-height:1.6;max-width:760px}
