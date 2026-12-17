@@ -60,8 +60,11 @@ img{display:block;max-width:100%;height:auto}
 .top .who{font-family:var(--display);font-size:27px;text-transform:uppercase;letter-spacing:.015em;line-height:1;color:#fff}
 .top .role{font-family:var(--hud);font-size:10px;letter-spacing:.2em;color:var(--dim);text-transform:uppercase}
 .top .sp{flex:1}
-.chip{font-family:var(--hud);font-size:10px;letter-spacing:.18em;text-transform:uppercase;
-  color:var(--bone);border:1px solid var(--line);padding:6px 10px;display:flex;align-items:center;gap:7px;white-space:nowrap}
+.chip{font-family:var(--hud);font-size:10px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;
+  color:var(--bone);border:1px solid var(--line);padding:6px 10px;display:flex;align-items:center;gap:7px;white-space:nowrap;
+  cursor:pointer;transition:border-color .16s,color .16s}
+a.chip:hover,a.chip:focus-visible{border-color:var(--purple-lit);color:var(--flash)}
+a.chip:hover .dot{background:var(--flash)}
 .dot{width:6px;height:6px;background:var(--purple-lit);border-radius:50%;animation:pulse 2s infinite}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
 .tbtn{font-family:var(--hud);font-size:10px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;
