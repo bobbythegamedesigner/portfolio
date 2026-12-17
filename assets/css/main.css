@@ -33,7 +33,11 @@ img{display:block;max-width:100%;height:auto}
 [hidden]{display:none!important}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
-/* film grain + vignette */
+/* film grain + vignette.
+   NOTE: .fx sits at z-index 200 over everything, so anything under it is
+   darkened — worst at the viewport edges, where rgba(0,0,0,.6) cost the
+   header ~28% of its brightness. UI chrome (.top, .menu, .bot) is therefore
+   lifted to z-index 210 and #boot to 220. Atmosphere is for content only. */
 .fx{position:fixed;inset:0;pointer-events:none;z-index:200}
 .fx:before{content:"";position:absolute;inset:0;opacity:.12;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
@@ -48,7 +52,7 @@ img{display:block;max-width:100%;height:auto}
    TOP BAR (shared by every page)
    ============================================================ */
 .top{display:flex;align-items:center;gap:16px;padding:14px 26px;border-bottom:1px solid var(--line);
-  background:var(--panel);position:sticky;top:0;z-index:20}
+  background:var(--panel);position:sticky;top:0;z-index:210}
 .top a.brand{display:flex;align-items:center;gap:16px;text-decoration:none}
 .badge{width:38px;height:38px;display:grid;place-items:center;flex:none}
 .badge:before{background:var(--purple)}
@@ -205,7 +209,7 @@ button.btn{border:0;background:transparent;cursor:pointer;padding:0;font:inherit
   .mm body{overflow:hidden}
   .mm .only-mm{display:inline-flex}
   .mm .only-plain{display:none}
-  .mm #boot{position:fixed;inset:0;z-index:150;background:var(--ink);
+  .mm #boot{position:fixed;inset:0;z-index:220;background:var(--ink);
     background-image:radial-gradient(circle at 22% 12%,rgba(106,31,176,.42),transparent 58%),radial-gradient(circle at 85% 95%,rgba(106,31,176,.2),transparent 55%);
     display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;transition:opacity .45s ease,visibility .45s}
   .mm #boot[hidden]{display:none}
@@ -223,7 +227,7 @@ button.btn{border:0;background:transparent;cursor:pointer;padding:0;font:inherit
   .mm #shell{height:100%;display:grid;grid-template-rows:auto 1fr auto}
   .mm .top{position:relative}
   .mm .body{display:grid;grid-template-columns:294px 1fr;min-height:0}
-  .mm .menu{border-bottom:0;border-right:1px solid var(--line);padding:22px 0;overflow-y:auto;display:flex;flex-direction:column}
+  .mm .menu{border-bottom:0;border-right:1px solid var(--line);padding:22px 0;overflow-y:auto;display:flex;flex-direction:column;position:relative;z-index:210}
   .mm .menu-label{display:block;font-family:var(--hud);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);padding:0 26px 14px}
   .mm .menu-items{flex-direction:column;gap:3px}
   .mm .mi{padding:0 26px}
@@ -240,7 +244,7 @@ button.btn{border:0;background:transparent;cursor:pointer;padding:0;font:inherit
   .mm .pane{display:none;padding:0;border:0;animation:in .3s cubic-bezier(.2,.7,.3,1)}
   .mm .pane.on{display:block}
   @keyframes in{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
-  .mm .bot{display:flex;align-items:center;gap:22px;padding:12px 26px;border-top:1px solid var(--line);background:var(--panel);flex-wrap:wrap}
+  .mm .bot{display:flex;align-items:center;gap:22px;padding:12px 26px;border-top:1px solid var(--line);background:var(--panel);flex-wrap:wrap;position:relative;z-index:210}
   .hint{display:flex;align-items:center;gap:8px;font-family:var(--hud);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
   .key{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border:1px solid var(--line);background:var(--panel-2);color:var(--bone);font-size:10px}
   .bot .sp{flex:1}
